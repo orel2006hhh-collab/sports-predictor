@@ -169,8 +169,8 @@
         },
         {
           "name": "Casumo",
-          "home": 1.7,
-          "away": 2.0
+          "home": 1.67,
+          "away": 2.05
         }
       ],
       "ai_reasoning": "Прогноз на основе коэффициентов: Chicago Bulls (54%)",
@@ -407,14 +407,14 @@
           "away": 1.31
         },
         {
+          "name": "Unibet (UK)",
+          "home": 3.6,
+          "away": 1.29
+        },
+        {
           "name": "Casumo",
           "home": 3.25,
           "away": 1.25
-        },
-        {
-          "name": "Paddy Power",
-          "home": 3.4,
-          "away": 1.3
         }
       ],
       "ai_reasoning": "Прогноз на основе коэффициентов: San Antonio Spurs (74%)",
@@ -550,5 +550,5 @@
       "away_odds": 2.88
     }
   ],
-  "updated_at": "2026-11-28T17:22:03.358777"
+  "updated_at": "2026-11-28T17:59:28.493278"
 }
