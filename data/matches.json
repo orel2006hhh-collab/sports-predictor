@@ -16,9 +16,19 @@
           "away": 1.89
         },
         {
+          "name": "LowVig.ag",
+          "home": 1.93,
+          "away": 1.93
+        },
+        {
           "name": "Paddy Power",
           "home": 1.9,
           "away": 1.9
+        },
+        {
+          "name": "BetOnline.ag",
+          "home": 1.91,
+          "away": 1.91
         },
         {
           "name": "888sport",
@@ -27,8 +37,8 @@
         },
         {
           "name": "Betfred (UK)",
-          "home": 1.91,
-          "away": 1.87
+          "home": 1.87,
+          "away": 1.91
         },
         {
           "name": "William Hill",
@@ -39,16 +49,6 @@
           "name": "Unibet (FR)",
           "home": 1.77,
           "away": 1.74
-        },
-        {
-          "name": "Codere (IT)",
-          "home": 1.92,
-          "away": 1.89
-        },
-        {
-          "name": "Betano (UK)",
-          "home": 1.91,
-          "away": 1.85
         }
       ],
       "ai_reasoning": "Прогноз на основе коэффициентов: Miami Heat (51%)",
@@ -67,14 +67,14 @@
       "home": "San Antonio Spurs",
       "away": "Boston Celtics",
       "winner": "San Antonio Spurs",
-      "prob": 62,
+      "prob": 61,
       "total_prediction": "Тотал БОЛЬШЕ 214.5",
       "bookmakers_list": "FanDuel, BetOnline.ag, LowVig.ag, Paddy Power, DraftKings",
       "bookmakers_odds": [
         {
           "name": "FanDuel",
-          "home": 1.56,
-          "away": 2.52
+          "home": 1.57,
+          "away": 2.46
         },
         {
           "name": "BetOnline.ag",
@@ -93,8 +93,8 @@
         },
         {
           "name": "DraftKings",
-          "home": 1.53,
-          "away": 2.59
+          "home": 1.55,
+          "away": 2.54
         },
         {
           "name": "Casumo",
@@ -103,8 +103,8 @@
         },
         {
           "name": "1xBet",
-          "home": 1.53,
-          "away": 2.61
+          "home": 1.55,
+          "away": 2.56
         },
         {
           "name": "888sport",
@@ -112,15 +112,15 @@
           "away": 2.5
         }
       ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: San Antonio Spurs (62%)",
+      "ai_reasoning": "Прогноз на основе коэффициентов: San Antonio Spurs (61%)",
       "home_form": "?",
       "away_form": "?",
       "home_ppg": "?",
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 1.62,
-      "away_odds": 2.62
+      "home_odds": 1.64,
+      "away_odds": 2.56
     },
     {
       "date": "30.11.2026",
@@ -200,18 +200,18 @@
         },
         {
           "name": "LowVig.ag",
-          "home": 2.71,
-          "away": 1.51
+          "home": 2.58,
+          "away": 1.56
         },
         {
           "name": "BetOnline.ag",
-          "home": 2.7,
-          "away": 1.51
+          "home": 2.57,
+          "away": 1.56
         },
         {
           "name": "BetUS",
-          "home": 2.67,
-          "away": 1.51
+          "home": 2.59,
+          "away": 1.54
         },
         {
           "name": "Paddy Power",
@@ -225,8 +225,8 @@
         },
         {
           "name": "Betfred (UK)",
-          "home": 2.55,
-          "away": 1.48
+          "home": 2.5,
+          "away": 1.5
         },
         {
           "name": "888sport",
@@ -256,13 +256,13 @@
       "bookmakers_odds": [
         {
           "name": "FanDuel",
-          "home": 1.48,
-          "away": 2.76
+          "home": 1.49,
+          "away": 2.72
         },
         {
           "name": "Paddy Power",
-          "home": 1.44,
-          "away": 2.7
+          "home": 1.47,
+          "away": 2.62
         },
         {
           "name": "888sport",
@@ -302,8 +302,8 @@
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 1.53,
-      "away_odds": 2.87
+      "home_odds": 1.55,
+      "away_odds": 2.83
     },
     {
       "date": "30.11.2026",
@@ -327,13 +327,13 @@
         },
         {
           "name": "BetOnline.ag",
-          "home": 2.25,
-          "away": 1.69
+          "home": 2.27,
+          "away": 1.68
         },
         {
           "name": "LowVig.ag",
-          "home": 2.27,
-          "away": 1.69
+          "home": 2.29,
+          "away": 1.68
         },
         {
           "name": "Betfred (UK)",
@@ -434,7 +434,7 @@
       "away": "New Orleans Pelicans",
       "winner": "Portland Trail Blazers",
       "prob": 78,
-      "total_prediction": "Тотал БОЛЬШЕ 229.5",
+      "total_prediction": "Тотал БОЛЬШЕ 228.5",
       "bookmakers_list": "FanDuel, Paddy Power, Unibet (FR), 888sport, Betano (UK)",
       "bookmakers_odds": [
         {
@@ -494,29 +494,29 @@
       "home": "Golden State Warriors",
       "away": "Los Angeles Clippers",
       "winner": "Golden State Warriors",
-      "prob": 59,
+      "prob": 58,
       "total_prediction": "Тотал БОЛЬШЕ 215.5",
       "bookmakers_list": "FanDuel, LowVig.ag, Paddy Power, BetOnline.ag, 888sport",
       "bookmakers_odds": [
         {
           "name": "FanDuel",
-          "home": 1.64,
-          "away": 2.32
+          "home": 1.66,
+          "away": 2.28
         },
         {
           "name": "LowVig.ag",
-          "home": 1.67,
-          "away": 2.32
+          "home": 1.69,
+          "away": 2.27
         },
         {
           "name": "Paddy Power",
-          "home": 1.6,
-          "away": 2.3
+          "home": 1.61,
+          "away": 2.25
         },
         {
           "name": "BetOnline.ag",
-          "home": 1.67,
-          "away": 2.3
+          "home": 1.69,
+          "away": 2.25
         },
         {
           "name": "888sport",
@@ -531,23 +531,23 @@
         {
           "name": "Betfred (UK)",
           "home": 1.65,
-          "away": 2.2
+          "away": 2.25
         },
         {
           "name": "Codere (IT)",
           "home": 1.64,
-          "away": 2.22
+          "away": 2.23
         }
       ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: Golden State Warriors (59%)",
+      "ai_reasoning": "Прогноз на основе коэффициентов: Golden State Warriors (58%)",
       "home_form": "?",
       "away_form": "?",
       "home_ppg": "?",
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 1.71,
-      "away_odds": 2.41
+      "home_odds": 1.73,
+      "away_odds": 2.38
     },
     {
       "date": "30.11.2026",
@@ -555,24 +555,24 @@
       "home": "Sacramento Kings",
       "away": "Minnesota Timberwolves",
       "winner": "Minnesota Timberwolves",
-      "prob": 75,
+      "prob": 76,
       "total_prediction": "Тотал БОЛЬШЕ 220.5",
       "bookmakers_list": "FanDuel, Betfair, Betfair, Betano (UK), 888sport",
       "bookmakers_odds": [
         {
           "name": "FanDuel",
-          "home": 3.85,
-          "away": 1.28
+          "home": 3.95,
+          "away": 1.27
         },
         {
           "name": "Betfair",
           "home": 4.0,
-          "away": 1.31
+          "away": 1.32
         },
         {
           "name": "Betfair",
           "home": 4.0,
-          "away": 1.31
+          "away": 1.32
         },
         {
           "name": "Betano (UK)",
@@ -586,8 +586,8 @@
         },
         {
           "name": "Paddy Power",
-          "home": 3.5,
-          "away": 1.29
+          "home": 3.8,
+          "away": 1.25
         },
         {
           "name": "Unibet (FR)",
@@ -600,15 +600,15 @@
           "away": 1.25
         }
       ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: Minnesota Timberwolves (75%)",
+      "ai_reasoning": "Прогноз на основе коэффициентов: Minnesota Timberwolves (76%)",
       "home_form": "?",
       "away_form": "?",
       "home_ppg": "?",
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 4.0,
-      "away_odds": 1.33
+      "home_odds": 4.11,
+      "away_odds": 1.32
     },
     {
       "date": "05.12.2026",
@@ -717,9 +717,9 @@
           "away": 1.31
         },
         {
-          "name": "Unibet (UK)",
-          "home": 3.6,
-          "away": 1.3
+          "name": "Casumo",
+          "home": 3.25,
+          "away": 1.25
         }
       ],
       "ai_reasoning": "Прогноз на основе коэффициентов: San Antonio Spurs (73%)",
@@ -855,5 +855,5 @@
       "away_odds": 2.98
     }
   ],
-  "updated_at": "2026-11-29T17:26:00.680566"
+  "updated_at": "2026-11-29T18:33:39.605136"
 }
