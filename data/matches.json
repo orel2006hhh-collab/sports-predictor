@@ -78,13 +78,13 @@
         },
         {
           "name": "FanDuel",
-          "home": 3.95,
-          "away": 1.27
+          "home": 4.2,
+          "away": 1.25
         },
         {
           "name": "Paddy Power",
-          "home": 3.8,
-          "away": 1.25
+          "home": 4.1,
+          "away": 1.22
         },
         {
           "name": "PMU (FR)",
@@ -123,5 +123,5 @@
       "away_odds": 1.3
     }
   ],
-  "updated_at": "2026-12-08T21:08:52.277534"
+  "updated_at": "2026-12-08T21:47:59.832224"
 }
