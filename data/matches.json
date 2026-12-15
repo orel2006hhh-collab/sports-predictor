@@ -6,39 +6,39 @@
       "home": "Cleveland Cavaliers",
       "away": "San Antonio Spurs",
       "winner": "San Antonio Spurs",
-      "prob": 64,
+      "prob": 63,
       "total_prediction": "Тотал БОЛЬШЕ 226.5",
       "bookmakers_list": "FanDuel, Betfair, Betfair, Paddy Power, Sky Bet",
       "bookmakers_odds": [
         {
           "name": "FanDuel",
-          "home": 2.64,
-          "away": 1.51
+          "home": 2.6,
+          "away": 1.53
         },
         {
           "name": "Betfair",
-          "home": 2.78,
-          "away": 1.54
+          "home": 2.72,
+          "away": 1.56
         },
         {
           "name": "Betfair",
-          "home": 2.78,
-          "away": 1.54
+          "home": 2.72,
+          "away": 1.56
         },
         {
           "name": "Paddy Power",
-          "home": 2.62,
-          "away": 1.47
-        },
-        {
-          "name": "Sky Bet",
-          "home": 2.63,
+          "home": 2.55,
           "away": 1.5
         },
         {
+          "name": "Sky Bet",
+          "home": 2.5,
+          "away": 1.53
+        },
+        {
           "name": "Unibet (FR)",
-          "home": 2.4,
-          "away": 1.45
+          "home": 2.5,
+          "away": 1.48
         },
         {
           "name": "Betfred (UK)",
@@ -51,15 +51,15 @@
           "away": 1.5
         }
       ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: San Antonio Spurs (64%)",
+      "ai_reasoning": "Прогноз на основе коэффициентов: San Antonio Spurs (63%)",
       "home_form": "?",
       "away_form": "?",
       "home_ppg": "?",
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 2.75,
-      "away_odds": 1.57
+      "home_odds": 2.7,
+      "away_odds": 1.59
     },
     {
       "date": "16.12.2026",
@@ -84,7 +84,7 @@
         {
           "name": "Betfair",
           "home": 2.12,
-          "away": 1.85
+          "away": 1.87
         },
         {
           "name": "888sport",
@@ -123,5 +123,5 @@
       "away_odds": 1.9
     }
   ],
-  "updated_at": "2026-12-15T06:08:13.196236"
+  "updated_at": "2026-12-15T07:24:07.714278"
 }
