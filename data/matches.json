@@ -1,24 +1,34 @@
 {
   "matches": [
     {
-      "date": "14.12.2026",
-      "time": "03:11",
-      "home": "San Antonio Spurs",
-      "away": "Los Angeles Clippers",
-      "winner": "Los Angeles Clippers",
-      "prob": 59,
-      "total_prediction": "Тотал БОЛЬШЕ 215.5",
-      "bookmakers_list": "FanDuel, Paddy Power, Sky Bet, Casumo, 888sport",
+      "date": "16.12.2026",
+      "time": "04:11",
+      "home": "Cleveland Cavaliers",
+      "away": "San Antonio Spurs",
+      "winner": "San Antonio Spurs",
+      "prob": 64,
+      "total_prediction": "Тотал БОЛЬШЕ 226.5",
+      "bookmakers_list": "FanDuel, Betfair, Betfair, Paddy Power, Sky Bet",
       "bookmakers_odds": [
         {
           "name": "FanDuel",
-          "home": 2.28,
-          "away": 1.61
+          "home": 2.64,
+          "away": 1.51
+        },
+        {
+          "name": "Betfair",
+          "home": 2.78,
+          "away": 1.54
+        },
+        {
+          "name": "Betfair",
+          "home": 2.78,
+          "away": 1.54
         },
         {
           "name": "Paddy Power",
-          "home": 2.2,
-          "away": 1.67
+          "home": 2.62,
+          "away": 1.47
         },
         {
           "name": "Sky Bet",
@@ -26,224 +36,92 @@
           "away": 1.5
         },
         {
-          "name": "Casumo",
-          "home": 2.2,
-          "away": 1.62
+          "name": "Unibet (FR)",
+          "home": 2.4,
+          "away": 1.45
         },
         {
-          "name": "888sport",
-          "home": 2.2,
-          "away": 1.67
-        },
-        {
-          "name": "Unibet (UK)",
-          "home": 2.25,
-          "away": 1.65
-        },
-        {
-          "name": "Bet Victor",
-          "home": 2.15,
-          "away": 1.6
-        },
-        {
-          "name": "Betano (UK)",
-          "home": 2.15,
-          "away": 1.6
-        }
-      ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: Los Angeles Clippers (59%)",
-      "home_form": "?",
-      "away_form": "?",
-      "home_ppg": "?",
-      "away_ppg": "?",
-      "home_win_pct": "?",
-      "away_win_pct": "?",
-      "home_odds": 2.42,
-      "away_odds": 1.71
-    },
-    {
-      "date": "14.12.2026",
-      "time": "05:10",
-      "home": "Sacramento Kings",
-      "away": "New Orleans Pelicans",
-      "winner": "New Orleans Pelicans",
-      "prob": 63,
-      "total_prediction": "Тотал БОЛЬШЕ 230.5",
-      "bookmakers_list": "FanDuel, Paddy Power, DraftKings, Casumo, BoyleSports",
-      "bookmakers_odds": [
-        {
-          "name": "FanDuel",
-          "home": 2.6,
-          "away": 1.53
-        },
-        {
-          "name": "Paddy Power",
+          "name": "Betfred (UK)",
           "home": 2.55,
           "away": 1.5
         },
         {
-          "name": "DraftKings",
+          "name": "888sport",
           "home": 2.6,
-          "away": 1.52
-        },
-        {
-          "name": "Casumo",
-          "home": 2.5,
           "away": 1.5
-        },
+        }
+      ],
+      "ai_reasoning": "Прогноз на основе коэффициентов: San Antonio Spurs (64%)",
+      "home_form": "?",
+      "away_form": "?",
+      "home_ppg": "?",
+      "away_ppg": "?",
+      "home_win_pct": "?",
+      "away_win_pct": "?",
+      "home_odds": 2.75,
+      "away_odds": 1.57
+    },
+    {
+      "date": "16.12.2026",
+      "time": "07:10",
+      "home": "Portland Trail Blazers",
+      "away": "Denver Nuggets",
+      "winner": "Denver Nuggets",
+      "prob": 53,
+      "total_prediction": "Тотал БОЛЬШЕ 231.5",
+      "bookmakers_list": "DraftKings, Unibet (FR), Betfair, 888sport, LowVig.ag",
+      "bookmakers_odds": [
         {
-          "name": "BoyleSports",
-          "home": 2.62,
-          "away": 1.5
+          "name": "DraftKings",
+          "home": 2.02,
+          "away": 1.83
         },
         {
           "name": "Unibet (FR)",
-          "home": 2.5,
-          "away": 1.43
-        },
-        {
-          "name": "888sport",
-          "home": 2.75,
-          "away": 1.44
-        },
-        {
-          "name": "Unibet (UK)",
-          "home": 2.7,
-          "away": 1.5
-        }
-      ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: New Orleans Pelicans (63%)",
-      "home_form": "?",
-      "away_form": "?",
-      "home_ppg": "?",
-      "away_ppg": "?",
-      "home_win_pct": "?",
-      "away_win_pct": "?",
-      "home_odds": 2.7,
-      "away_odds": 1.59
-    },
-    {
-      "date": "15.12.2026",
-      "time": "03:10",
-      "home": "Orlando Magic",
-      "away": "Philadelphia 76ers",
-      "winner": "Philadelphia 76ers",
-      "prob": 57,
-      "total_prediction": "Тотал БОЛЬШЕ 209.5",
-      "bookmakers_list": "FanDuel, Sky Bet, Paddy Power, Casumo, 888sport",
-      "bookmakers_odds": [
-        {
-          "name": "FanDuel",
-          "home": 2.24,
-          "away": 1.68
-        },
-        {
-          "name": "Sky Bet",
-          "home": 2.2,
-          "away": 1.67
-        },
-        {
-          "name": "Paddy Power",
-          "home": 2.2,
-          "away": 1.65
-        },
-        {
-          "name": "Casumo",
-          "home": 2.05,
-          "away": 1.67
-        },
-        {
-          "name": "888sport",
-          "home": 2.15,
-          "away": 1.7
-        },
-        {
-          "name": "Betfred (UK)",
-          "home": 2.15,
-          "away": 1.69
-        },
-        {
-          "name": "Betclic (FR)",
-          "home": 2.03,
-          "away": 1.62
-        },
-        {
-          "name": "Codere (IT)",
-          "home": 2.05,
-          "away": 1.63
-        }
-      ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: Philadelphia 76ers (57%)",
-      "home_form": "?",
-      "away_form": "?",
-      "home_ppg": "?",
-      "away_ppg": "?",
-      "home_win_pct": "?",
-      "away_win_pct": "?",
-      "home_odds": 2.33,
-      "away_odds": 1.75
-    },
-    {
-      "date": "15.12.2026",
-      "time": "04:10",
-      "home": "Memphis Grizzlies",
-      "away": "Golden State Warriors",
-      "winner": "Golden State Warriors",
-      "prob": 54,
-      "total_prediction": "Тотал БОЛЬШЕ 224.5",
-      "bookmakers_list": "FanDuel, Paddy Power, Sky Bet, Casumo, 1xBet",
-      "bookmakers_odds": [
-        {
-          "name": "FanDuel",
-          "home": 2.08,
-          "away": 1.79
-        },
-        {
-          "name": "Paddy Power",
-          "home": 2.05,
-          "away": 1.75
-        },
-        {
-          "name": "Sky Bet",
-          "home": 2.1,
+          "home": 1.92,
           "away": 1.73
         },
         {
-          "name": "Casumo",
+          "name": "Betfair",
+          "home": 2.12,
+          "away": 1.85
+        },
+        {
+          "name": "888sport",
           "home": 2.0,
-          "away": 1.73
+          "away": 1.8
         },
         {
-          "name": "1xBet",
+          "name": "LowVig.ag",
           "home": 2.02,
           "away": 1.85
         },
         {
-          "name": "Coolbet",
-          "home": 2.1,
-          "away": 1.77
+          "name": "Codere (IT)",
+          "home": 1.9,
+          "away": 1.74
         },
         {
-          "name": "Betclic (FR)",
-          "home": 1.96,
-          "away": 1.67
+          "name": "Betfair",
+          "home": 2.12,
+          "away": 1.85
         },
         {
-          "name": "DraftKings",
-          "home": 1.95,
-          "away": 1.88
+          "name": "Betfred (UK)",
+          "home": 2.0,
+          "away": 1.8
         }
       ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: Golden State Warriors (54%)",
+      "ai_reasoning": "Прогноз на основе коэффициентов: Denver Nuggets (53%)",
       "home_form": "?",
       "away_form": "?",
       "home_ppg": "?",
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 2.16,
-      "away_odds": 1.86
+      "home_odds": 2.11,
+      "away_odds": 1.9
     }
   ],
-  "updated_at": "2026-12-14T01:37:04.454156"
+  "updated_at": "2026-12-15T06:08:13.196236"
 }
