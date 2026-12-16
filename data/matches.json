@@ -18,12 +18,12 @@
         {
           "name": "Betfair",
           "home": 1.2,
-          "away": 5.8
+          "away": 5.7
         },
         {
           "name": "Betfair",
           "home": 1.2,
-          "away": 5.8
+          "away": 5.7
         },
         {
           "name": "Paddy Power",
@@ -139,13 +139,13 @@
         },
         {
           "name": "Betfair",
-          "home": 1.77,
-          "away": 2.28
+          "home": 1.8,
+          "away": 2.24
         },
         {
           "name": "Betfair",
-          "home": 1.77,
-          "away": 2.28
+          "home": 1.8,
+          "away": 2.24
         },
         {
           "name": "Casumo",
@@ -201,12 +201,12 @@
         {
           "name": "Betfair",
           "home": 1.55,
-          "away": 2.76
+          "away": 2.78
         },
         {
           "name": "Betfair",
           "home": 1.55,
-          "away": 2.76
+          "away": 2.78
         },
         {
           "name": "Unibet (FR)",
@@ -312,13 +312,13 @@
       "away": "Dallas Mavericks",
       "winner": "Dallas Mavericks",
       "prob": 62,
-      "total_prediction": "Тотал БОЛЬШЕ 225.5",
+      "total_prediction": "Тотал БОЛЬШЕ 224.5",
       "bookmakers_list": "FanDuel, Paddy Power, Betfred (UK), 1xBet, Unibet (UK)",
       "bookmakers_odds": [
         {
           "name": "FanDuel",
-          "home": 2.52,
-          "away": 1.56
+          "home": 2.56,
+          "away": 1.54
         },
         {
           "name": "Paddy Power",
@@ -363,8 +363,8 @@
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 2.62,
-      "away_odds": 1.62
+      "home_odds": 2.66,
+      "away_odds": 1.6
     },
     {
       "date": "17.12.2026",
@@ -378,8 +378,8 @@
       "bookmakers_odds": [
         {
           "name": "FanDuel",
-          "home": 1.63,
-          "away": 2.32
+          "home": 1.62,
+          "away": 2.36
         },
         {
           "name": "Betfair",
@@ -389,7 +389,7 @@
         {
           "name": "Betfair",
           "home": 1.67,
-          "away": 2.44
+          "away": 2.46
         },
         {
           "name": "Paddy Power",
@@ -424,28 +424,38 @@
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 1.7,
-      "away_odds": 2.42
+      "home_odds": 1.69,
+      "away_odds": 2.46
     },
     {
       "date": "17.12.2026",
       "time": "04:10",
       "home": "Chicago Bulls",
       "away": "Utah Jazz",
-      "winner": "Chicago Bulls",
-      "prob": 51,
+      "winner": "Utah Jazz",
+      "prob": 50,
       "total_prediction": "Тотал БОЛЬШЕ 236.5",
       "bookmakers_list": "FanDuel, BetOnline.ag, Paddy Power, LowVig.ag, Betfred (UK)",
       "bookmakers_odds": [
         {
           "name": "FanDuel",
-          "home": 1.89,
-          "away": 1.96
+          "home": 1.93,
+          "away": 1.93
+        },
+        {
+          "name": "BetOnline.ag",
+          "home": 1.91,
+          "away": 1.91
         },
         {
           "name": "Paddy Power",
           "home": 1.9,
           "away": 1.9
+        },
+        {
+          "name": "LowVig.ag",
+          "home": 1.93,
+          "away": 1.93
         },
         {
           "name": "Betfred (UK)",
@@ -466,27 +476,17 @@
           "name": "Unibet (UK)",
           "home": 1.85,
           "away": 1.98
-        },
-        {
-          "name": "Unibet (FR)",
-          "home": 1.79,
-          "away": 1.92
-        },
-        {
-          "name": "Bet Victor",
-          "home": 1.83,
-          "away": 1.95
         }
       ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: Chicago Bulls (51%)",
+      "ai_reasoning": "Прогноз на основе коэффициентов: Utah Jazz (50%)",
       "home_form": "?",
       "away_form": "?",
       "home_ppg": "?",
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 1.96,
-      "away_odds": 2.04
+      "home_odds": 2.0,
+      "away_odds": 2.0
     },
     {
       "date": "17.12.2026",
@@ -505,13 +505,13 @@
         },
         {
           "name": "LowVig.ag",
-          "home": 2.07,
-          "away": 1.81
+          "home": 2.01,
+          "away": 1.85
         },
         {
           "name": "BetOnline.ag",
-          "home": 2.05,
-          "away": 1.8
+          "home": 1.99,
+          "away": 1.84
         },
         {
           "name": "888sport",
@@ -683,8 +683,8 @@
       "bookmakers_odds": [
         {
           "name": "FanDuel",
-          "home": 1.11,
-          "away": 7.4
+          "home": 1.1,
+          "away": 7.6
         },
         {
           "name": "Paddy Power",
@@ -693,13 +693,13 @@
         },
         {
           "name": "Unibet (UK)",
-          "home": 1.12,
+          "home": 1.1,
           "away": 7.0
         },
         {
           "name": "Unibet (FR)",
           "home": 1.09,
-          "away": 6.2
+          "away": 6.3
         },
         {
           "name": "William Hill",
@@ -709,7 +709,7 @@
         {
           "name": "Codere (IT)",
           "home": 1.1,
-          "away": 6.6
+          "away": 7.0
         },
         {
           "name": "888sport",
@@ -729,8 +729,8 @@
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 1.15,
-      "away_odds": 7.7
+      "home_odds": 1.14,
+      "away_odds": 7.91
     },
     {
       "date": "17.12.2026",
@@ -738,24 +738,24 @@
       "home": "Minnesota Timberwolves",
       "away": "Los Angeles Lakers",
       "winner": "Minnesota Timberwolves",
-      "prob": 56,
-      "total_prediction": "Тотал БОЛЬШЕ 224.5",
+      "prob": 59,
+      "total_prediction": "Тотал БОЛЬШЕ 223.5",
       "bookmakers_list": "FanDuel, BoyleSports, Paddy Power, Betfred (UK), Unibet (FR)",
       "bookmakers_odds": [
         {
           "name": "FanDuel",
-          "home": 1.7,
-          "away": 2.2
+          "home": 1.63,
+          "away": 2.34
         },
         {
           "name": "BoyleSports",
           "home": 1.62,
-          "away": 2.25
+          "away": 2.15
         },
         {
           "name": "Paddy Power",
-          "home": 1.67,
-          "away": 2.15
+          "home": 1.6,
+          "away": 2.3
         },
         {
           "name": "Betfred (UK)",
@@ -774,25 +774,25 @@
         },
         {
           "name": "William Hill",
-          "home": 1.62,
-          "away": 2.3
+          "home": 1.67,
+          "away": 2.2
         },
         {
           "name": "Betclic (FR)",
-          "home": 1.59,
-          "away": 2.32
+          "home": 1.64,
+          "away": 2.22
         }
       ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: Minnesota Timberwolves (56%)",
+      "ai_reasoning": "Прогноз на основе коэффициентов: Minnesota Timberwolves (59%)",
       "home_form": "?",
       "away_form": "?",
       "home_ppg": "?",
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 1.77,
-      "away_odds": 2.29
+      "home_odds": 1.7,
+      "away_odds": 2.43
     }
   ],
-  "updated_at": "2026-12-16T19:17:10.040177"
+  "updated_at": "2026-12-16T19:48:19.926780"
 }
