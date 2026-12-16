@@ -2,64 +2,64 @@
   "matches": [
     {
       "date": "16.12.2026",
-      "time": "07:15",
+      "time": "07:12",
       "home": "Portland Trail Blazers",
       "away": "Denver Nuggets",
-      "winner": "Denver Nuggets",
-      "prob": 53,
-      "total_prediction": "Тотал БОЛЬШЕ 234.5",
-      "bookmakers_list": "DraftKings, Unibet (FR), Betfair, 888sport, LowVig.ag",
+      "winner": "Portland Trail Blazers",
+      "prob": 51,
+      "total_prediction": "Тотал БОЛЬШЕ 227.5",
+      "bookmakers_list": "DraftKings, Unibet (FR), Betfair, 888sport, Betfair",
       "bookmakers_odds": [
         {
           "name": "DraftKings",
-          "home": 2.06,
-          "away": 1.8
+          "home": 1.85,
+          "away": 1.92
         },
         {
           "name": "Unibet (FR)",
-          "home": 2.05,
-          "away": 1.71
-        },
-        {
-          "name": "Betfair",
-          "home": 2.16,
-          "away": 1.85
-        },
-        {
-          "name": "888sport",
-          "home": 2.0,
+          "home": 1.75,
           "away": 1.8
         },
         {
-          "name": "LowVig.ag",
-          "home": 2.03,
-          "away": 1.84
+          "name": "Betfair",
+          "home": 1.98,
+          "away": 2.0
         },
         {
-          "name": "Codere (IT)",
-          "home": 2.11,
-          "away": 1.74
+          "name": "888sport",
+          "home": 1.91,
+          "away": 1.91
         },
         {
           "name": "Betfair",
-          "home": 2.16,
-          "away": 1.84
+          "home": 1.95,
+          "away": 2.04
         },
         {
-          "name": "Betfred (UK)",
-          "home": 2.1,
-          "away": 1.73
+          "name": "Unibet (UK)",
+          "home": 1.8,
+          "away": 2.05
+        },
+        {
+          "name": "Betano (UK)",
+          "home": 1.8,
+          "away": 1.95
+        },
+        {
+          "name": "William Hill",
+          "home": 1.91,
+          "away": 1.91
         }
       ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: Denver Nuggets (53%)",
+      "ai_reasoning": "Прогноз на основе коэффициентов: Portland Trail Blazers (51%)",
       "home_form": "?",
       "away_form": "?",
       "home_ppg": "?",
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 2.14,
-      "away_odds": 1.87
+      "home_odds": 1.96,
+      "away_odds": 2.04
     },
     {
       "date": "17.12.2026",
@@ -140,12 +140,12 @@
         {
           "name": "Betfair",
           "home": 1.2,
-          "away": 5.7
+          "away": 5.8
         },
         {
           "name": "Betfair",
           "home": 1.2,
-          "away": 5.7
+          "away": 5.8
         },
         {
           "name": "Paddy Power",
@@ -200,12 +200,12 @@
         },
         {
           "name": "Betfair",
-          "home": 1.55,
+          "home": 1.56,
           "away": 2.7
         },
         {
           "name": "Betfair",
-          "home": 1.55,
+          "home": 1.56,
           "away": 2.7
         },
         {
@@ -317,8 +317,8 @@
       "bookmakers_odds": [
         {
           "name": "FanDuel",
-          "home": 2.28,
-          "away": 1.66
+          "home": 2.3,
+          "away": 1.65
         },
         {
           "name": "Paddy Power",
@@ -363,8 +363,8 @@
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 2.38,
-      "away_odds": 1.73
+      "home_odds": 2.39,
+      "away_odds": 1.72
     },
     {
       "date": "17.12.2026",
@@ -382,9 +382,19 @@
           "away": 2.12
         },
         {
+          "name": "BetOnline.ag",
+          "home": 1.74,
+          "away": 2.16
+        },
+        {
           "name": "Paddy Power",
           "home": 1.72,
           "away": 2.1
+        },
+        {
+          "name": "LowVig.ag",
+          "home": 1.81,
+          "away": 2.07
         },
         {
           "name": "Betfred (UK)",
@@ -405,16 +415,6 @@
           "name": "Unibet (UK)",
           "home": 1.75,
           "away": 2.14
-        },
-        {
-          "name": "Unibet (FR)",
-          "home": 1.66,
-          "away": 2.0
-        },
-        {
-          "name": "Bet Victor",
-          "home": 1.68,
-          "away": 2.05
         }
       ],
       "ai_reasoning": "Прогноз на основе коэффициентов: Chicago Bulls (55%)",
@@ -443,6 +443,16 @@
           "away": 1.76
         },
         {
+          "name": "LowVig.ag",
+          "home": 2.22,
+          "away": 1.72
+        },
+        {
+          "name": "BetOnline.ag",
+          "home": 2.2,
+          "away": 1.71
+        },
+        {
           "name": "888sport",
           "home": 2.15,
           "away": 1.7
@@ -466,16 +476,6 @@
           "name": "Unibet (UK)",
           "home": 2.14,
           "away": 1.75
-        },
-        {
-          "name": "Unibet (FR)",
-          "home": 2.0,
-          "away": 1.66
-        },
-        {
-          "name": "Smarkets",
-          "home": 2.22,
-          "away": 1.78
         }
       ],
       "ai_reasoning": "Прогноз на основе коэффициентов: Miami Heat (55%)",
@@ -495,7 +495,7 @@
       "away": "New York Knicks",
       "winner": "New York Knicks",
       "prob": 68,
-      "total_prediction": "Тотал БОЛЬШЕ 221.5",
+      "total_prediction": "Тотал БОЛЬШЕ 223.5",
       "bookmakers_list": "FanDuel, Paddy Power, BetOnline.ag, LowVig.ag, Unibet (UK)",
       "bookmakers_odds": [
         {
@@ -509,14 +509,24 @@
           "away": 1.4
         },
         {
+          "name": "BetOnline.ag",
+          "home": 3.03,
+          "away": 1.41
+        },
+        {
+          "name": "LowVig.ag",
+          "home": 3.06,
+          "away": 1.41
+        },
+        {
           "name": "Unibet (UK)",
           "home": 3.0,
           "away": 1.42
         },
         {
           "name": "888sport",
-          "home": 3.1,
-          "away": 1.36
+          "home": 2.9,
+          "away": 1.4
         },
         {
           "name": "Unibet (FR)",
@@ -527,16 +537,6 @@
           "name": "Betfred (UK)",
           "home": 2.9,
           "away": 1.4
-        },
-        {
-          "name": "Bet Victor",
-          "home": 2.85,
-          "away": 1.37
-        },
-        {
-          "name": "William Hill",
-          "home": 3.1,
-          "away": 1.36
         }
       ],
       "ai_reasoning": "Прогноз на основе коэффициентов: New York Knicks (68%)",
@@ -556,7 +556,7 @@
       "away": "Sacramento Kings",
       "winner": "Oklahoma City Thunder",
       "prob": 86,
-      "total_prediction": "Тотал БОЛЬШЕ 224.5",
+      "total_prediction": "Тотал БОЛЬШЕ 226.5",
       "bookmakers_list": "FanDuel, Paddy Power, Betfred (UK), William Hill, Unibet (FR)",
       "bookmakers_odds": [
         {
@@ -582,7 +582,7 @@
         {
           "name": "Unibet (FR)",
           "home": 1.08,
-          "away": 5.8
+          "away": 5.7
         },
         {
           "name": "888sport",
@@ -733,5 +733,5 @@
       "away_odds": 2.24
     }
   ],
-  "updated_at": "2026-12-16T04:06:31.046167"
+  "updated_at": "2026-12-16T04:40:21.771365"
 }
