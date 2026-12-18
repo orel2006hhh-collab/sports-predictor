@@ -200,13 +200,13 @@
         },
         {
           "name": "BetOnline.ag",
-          "home": 3.0,
-          "away": 1.42
+          "home": 3.07,
+          "away": 1.4
         },
         {
           "name": "LowVig.ag",
-          "home": 3.02,
-          "away": 1.42
+          "home": 3.1,
+          "away": 1.4
         },
         {
           "name": "Paddy Power",
@@ -261,8 +261,8 @@
         },
         {
           "name": "LowVig.ag",
-          "home": 1.18,
-          "away": 5.4
+          "home": 1.17,
+          "away": 5.49
         },
         {
           "name": "Paddy Power",
@@ -272,7 +272,7 @@
         {
           "name": "BetOnline.ag",
           "home": 1.17,
-          "away": 5.31
+          "away": 5.4
         },
         {
           "name": "Unibet (FR)",
@@ -322,7 +322,7 @@
         },
         {
           "name": "BetOnline.ag",
-          "home": 2.56,
+          "home": 2.57,
           "away": 1.56
         },
         {
@@ -337,7 +337,7 @@
         },
         {
           "name": "LowVig.ag",
-          "home": 2.57,
+          "home": 2.58,
           "away": 1.56
         },
         {
@@ -445,12 +445,12 @@
         {
           "name": "LowVig.ag",
           "home": 1.17,
-          "away": 5.46
+          "away": 5.49
         },
         {
           "name": "BetOnline.ag",
           "home": 1.17,
-          "away": 5.37
+          "away": 5.4
         },
         {
           "name": "Paddy Power",
@@ -576,8 +576,8 @@
         },
         {
           "name": "Smarkets",
-          "home": 1.76,
-          "away": 2.22
+          "home": 1.73,
+          "away": 2.28
         },
         {
           "name": "Unibet (UK)",
@@ -627,8 +627,8 @@
         },
         {
           "name": "LowVig.ag",
-          "home": 3.02,
-          "away": 1.42
+          "home": 2.98,
+          "away": 1.43
         },
         {
           "name": "Paddy Power",
@@ -637,8 +637,8 @@
         },
         {
           "name": "BetOnline.ag",
-          "home": 3.0,
-          "away": 1.42
+          "home": 2.95,
+          "away": 1.43
         },
         {
           "name": "888sport",
@@ -733,5 +733,5 @@
       "away_odds": 3.8
     }
   ],
-  "updated_at": "2026-12-18T15:35:59.708439"
+  "updated_at": "2026-12-18T16:05:21.835469"
 }
