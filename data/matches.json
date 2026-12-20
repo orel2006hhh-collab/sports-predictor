@@ -17,13 +17,13 @@
         },
         {
           "name": "Betfair",
-          "home": 1.73,
-          "away": 2.32
+          "home": 1.77,
+          "away": 2.26
         },
         {
           "name": "Betfair",
-          "home": 1.73,
-          "away": 2.32
+          "home": 1.77,
+          "away": 2.26
         },
         {
           "name": "Paddy Power",
@@ -128,14 +128,14 @@
       "home": "Memphis Grizzlies",
       "away": "Phoenix Suns",
       "winner": "Memphis Grizzlies",
-      "prob": 62,
+      "prob": 63,
       "total_prediction": "Тотал БОЛЬШЕ 221.5",
       "bookmakers_list": "FanDuel, LowVig.ag, Betfair, Betfair, BetOnline.ag",
       "bookmakers_odds": [
         {
           "name": "FanDuel",
-          "home": 1.56,
-          "away": 2.52
+          "home": 1.52,
+          "away": 2.62
         },
         {
           "name": "LowVig.ag",
@@ -169,19 +169,19 @@
         },
         {
           "name": "888sport",
-          "home": 1.5,
-          "away": 2.6
+          "home": 1.44,
+          "away": 2.75
         }
       ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: Memphis Grizzlies (62%)",
+      "ai_reasoning": "Прогноз на основе коэффициентов: Memphis Grizzlies (63%)",
       "home_form": "?",
       "away_form": "?",
       "home_ppg": "?",
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 1.62,
-      "away_odds": 2.62
+      "home_odds": 1.58,
+      "away_odds": 2.73
     },
     {
       "date": "21.12.2026",
@@ -201,7 +201,7 @@
         {
           "name": "Smarkets",
           "home": 1.34,
-          "away": 3.55
+          "away": 3.6
         },
         {
           "name": "Betfair",
@@ -261,7 +261,7 @@
         },
         {
           "name": "Betfair",
-          "home": 1.17,
+          "home": 1.18,
           "away": 6.2
         },
         {
@@ -310,25 +310,25 @@
       "time": "03:10",
       "home": "Atlanta Hawks",
       "away": "Oklahoma City Thunder",
-      "winner": "Atlanta Hawks",
+      "winner": "Oklahoma City Thunder",
       "prob": 50,
-      "total_prediction": "Тотал БОЛЬШЕ 224.5",
+      "total_prediction": "Тотал БОЛЬШЕ 226.5",
       "bookmakers_list": "FanDuel, Betfair, Betfair, Paddy Power, 888sport",
       "bookmakers_odds": [
         {
           "name": "FanDuel",
-          "home": 1.91,
-          "away": 1.94
+          "home": 1.93,
+          "away": 1.93
         },
         {
           "name": "Betfair",
           "home": 2.0,
-          "away": 1.96
+          "away": 1.97
         },
         {
           "name": "Betfair",
           "home": 2.0,
-          "away": 1.96
+          "away": 1.97
         },
         {
           "name": "Paddy Power",
@@ -342,13 +342,13 @@
         },
         {
           "name": "Coolbet",
-          "home": 1.92,
-          "away": 1.92
+          "home": 1.91,
+          "away": 1.93
         },
         {
           "name": "Codere (IT)",
           "home": 1.88,
-          "away": 1.89
+          "away": 1.9
         },
         {
           "name": "Betfred (UK)",
@@ -356,15 +356,15 @@
           "away": 1.87
         }
       ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: Atlanta Hawks (50%)",
+      "ai_reasoning": "Прогноз на основе коэффициентов: Oklahoma City Thunder (50%)",
       "home_form": "?",
       "away_form": "?",
       "home_ppg": "?",
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 1.98,
-      "away_odds": 2.02
+      "home_odds": 2.0,
+      "away_odds": 2.0
     },
     {
       "date": "21.12.2026",
@@ -393,8 +393,8 @@
         },
         {
           "name": "Winamax (FR)",
-          "home": 4.1,
-          "away": 1.21
+          "home": 4.0,
+          "away": 1.22
         },
         {
           "name": "BetUS",
@@ -403,7 +403,7 @@
         },
         {
           "name": "Betfred (UK)",
-          "home": 4.2,
+          "home": 4.0,
           "away": 1.22
         },
         {
@@ -433,29 +433,29 @@
       "home": "Boston Celtics",
       "away": "Detroit Pistons",
       "winner": "Boston Celtics",
-      "prob": 72,
+      "prob": 75,
       "total_prediction": "Тотал БОЛЬШЕ 213.5",
       "bookmakers_list": "FanDuel, Betfair, Betfair, Paddy Power, Betfred (UK)",
       "bookmakers_odds": [
         {
           "name": "FanDuel",
-          "home": 1.33,
-          "away": 3.45
+          "home": 1.28,
+          "away": 3.9
         },
         {
           "name": "Betfair",
-          "home": 1.37,
-          "away": 3.55
+          "home": 1.34,
+          "away": 3.8
         },
         {
           "name": "Betfair",
-          "home": 1.37,
-          "away": 3.55
+          "home": 1.34,
+          "away": 3.75
         },
         {
           "name": "Paddy Power",
-          "home": 1.33,
-          "away": 3.25
+          "home": 1.25,
+          "away": 3.8
         },
         {
           "name": "Betfred (UK)",
@@ -469,7 +469,7 @@
         },
         {
           "name": "Unibet (UK)",
-          "home": 1.34,
+          "home": 1.33,
           "away": 3.45
         },
         {
@@ -478,15 +478,15 @@
           "away": 3.3
         }
       ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: Boston Celtics (72%)",
+      "ai_reasoning": "Прогноз на основе коэффициентов: Boston Celtics (75%)",
       "home_form": "?",
       "away_form": "?",
       "home_ppg": "?",
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 1.39,
-      "away_odds": 3.59
+      "home_odds": 1.33,
+      "away_odds": 4.05
     },
     {
       "date": "21.12.2026",
@@ -520,23 +520,23 @@
         },
         {
           "name": "888sport",
-          "home": 2.75,
-          "away": 1.44
+          "home": 2.6,
+          "away": 1.5
         },
         {
           "name": "Betfred (UK)",
-          "home": 2.65,
-          "away": 1.45
+          "home": 2.5,
+          "away": 1.53
         },
         {
           "name": "Codere (IT)",
-          "home": 2.65,
-          "away": 1.46
+          "home": 2.5,
+          "away": 1.51
         },
         {
           "name": "Unibet (FR)",
-          "home": 2.6,
-          "away": 1.44
+          "home": 2.45,
+          "away": 1.48
         }
       ],
       "ai_reasoning": "Прогноз на основе коэффициентов: Golden State Warriors (62%)",
@@ -581,7 +581,7 @@
         },
         {
           "name": "Codere (IT)",
-          "home": 2.55,
+          "home": 2.6,
           "away": 1.48
         },
         {
@@ -611,5 +611,5 @@
       "away_odds": 1.56
     }
   ],
-  "updated_at": "2026-12-20T15:02:23.151716"
+  "updated_at": "2026-12-20T15:34:42.781815"
 }
