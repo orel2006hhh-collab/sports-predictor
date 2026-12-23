@@ -22,23 +22,23 @@
         },
         {
           "name": "Betfair",
-          "home": 1.76,
-          "away": 2.24
+          "home": 1.79,
+          "away": 2.22
         },
         {
           "name": "Betfair",
-          "home": 1.76,
-          "away": 2.24
+          "home": 1.79,
+          "away": 2.22
         },
         {
           "name": "888sport",
-          "home": 1.8,
-          "away": 2.0
+          "home": 1.72,
+          "away": 2.1
         },
         {
           "name": "William Hill",
-          "home": 1.8,
-          "away": 2.0
+          "home": 1.72,
+          "away": 2.1
         },
         {
           "name": "Betfred (UK)",
@@ -79,7 +79,7 @@
         {
           "name": "Betfair",
           "home": 1.65,
-          "away": 2.48
+          "away": 2.52
         },
         {
           "name": "Paddy Power",
@@ -89,7 +89,7 @@
         {
           "name": "Betfair",
           "home": 1.65,
-          "away": 2.48
+          "away": 2.52
         },
         {
           "name": "William Hill",
@@ -139,13 +139,13 @@
         },
         {
           "name": "Betfair",
-          "home": 3.5,
-          "away": 1.37
+          "home": 3.4,
+          "away": 1.4
         },
         {
           "name": "Betfair",
-          "home": 3.5,
-          "away": 1.37
+          "home": 3.4,
+          "away": 1.4
         },
         {
           "name": "Paddy Power",
@@ -159,18 +159,18 @@
         },
         {
           "name": "Unibet (FR)",
-          "home": 3.15,
-          "away": 1.31
+          "home": 3.1,
+          "away": 1.32
         },
         {
           "name": "Betfred (UK)",
-          "home": 3.3,
-          "away": 1.31
+          "home": 3.2,
+          "away": 1.33
         },
         {
           "name": "Betclic (FR)",
-          "home": 3.35,
-          "away": 1.31
+          "home": 3.25,
+          "away": 1.33
         }
       ],
       "ai_reasoning": "Прогноз на основе коэффициентов: Cleveland Cavaliers (71%)",
@@ -200,8 +200,8 @@
         },
         {
           "name": "Betfair",
-          "home": 1.25,
-          "away": 4.8
+          "home": 1.24,
+          "away": 4.9
         },
         {
           "name": "Betfred (UK)",
@@ -210,8 +210,8 @@
         },
         {
           "name": "Betfair",
-          "home": 1.25,
-          "away": 4.8
+          "home": 1.24,
+          "away": 4.9
         },
         {
           "name": "Unibet (UK)",
@@ -256,28 +256,28 @@
       "bookmakers_odds": [
         {
           "name": "FanDuel",
-          "home": 5.3,
-          "away": 1.17
+          "home": 5.2,
+          "away": 1.18
         },
         {
           "name": "Sky Bet",
-          "home": 5.0,
-          "away": 1.17
-        },
-        {
-          "name": "Betfair",
-          "home": 5.5,
+          "home": 4.5,
           "away": 1.2
         },
         {
           "name": "Betfair",
-          "home": 5.5,
-          "away": 1.2
+          "home": 5.3,
+          "away": 1.22
+        },
+        {
+          "name": "Betfair",
+          "home": 5.3,
+          "away": 1.22
         },
         {
           "name": "1xBet",
-          "home": 5.78,
-          "away": 1.16
+          "home": 5.42,
+          "away": 1.17
         },
         {
           "name": "Paddy Power",
@@ -302,8 +302,8 @@
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 5.53,
-      "away_odds": 1.22
+      "home_odds": 5.41,
+      "away_odds": 1.23
     },
     {
       "date": "24.12.2026",
@@ -322,7 +322,7 @@
         },
         {
           "name": "Betfair",
-          "home": 1.32,
+          "home": 1.31,
           "away": 4.0
         },
         {
@@ -332,7 +332,7 @@
         },
         {
           "name": "Betfair",
-          "home": 1.32,
+          "home": 1.31,
           "away": 4.0
         },
         {
@@ -383,12 +383,12 @@
         },
         {
           "name": "Betfair",
-          "home": 2.94,
+          "home": 2.88,
           "away": 1.51
         },
         {
           "name": "Betfair",
-          "home": 2.94,
+          "home": 2.88,
           "away": 1.51
         },
         {
@@ -398,23 +398,23 @@
         },
         {
           "name": "Unibet (FR)",
-          "home": 2.65,
-          "away": 1.42
+          "home": 2.6,
+          "away": 1.44
         },
         {
           "name": "Betfred (UK)",
-          "home": 2.75,
-          "away": 1.44
+          "home": 2.65,
+          "away": 1.45
         },
         {
           "name": "Codere (IT)",
-          "home": 2.75,
-          "away": 1.44
+          "home": 2.65,
+          "away": 1.46
         },
         {
           "name": "Unibet (UK)",
-          "home": 2.8,
-          "away": 1.45
+          "home": 2.75,
+          "away": 1.48
         }
       ],
       "ai_reasoning": "Прогноз на основе коэффициентов: Houston Rockets (66%)",
@@ -445,12 +445,12 @@
         {
           "name": "Betfair",
           "home": 1.44,
-          "away": 3.2
+          "away": 3.15
         },
         {
           "name": "Betfair",
           "home": 1.44,
-          "away": 3.2
+          "away": 3.15
         },
         {
           "name": "Sky Bet",
@@ -464,13 +464,13 @@
         },
         {
           "name": "Unibet (FR)",
-          "home": 1.36,
-          "away": 2.9
+          "home": 1.38,
+          "away": 2.8
         },
         {
           "name": "Codere (IT)",
-          "home": 1.38,
-          "away": 2.95
+          "home": 1.4,
+          "away": 2.9
         },
         {
           "name": "888sport",
@@ -615,14 +615,14 @@
       "time": "04:10",
       "home": "New Orleans Pelicans",
       "away": "Oklahoma City Thunder",
-      "winner": "New Orleans Pelicans",
+      "winner": "Oklahoma City Thunder",
       "prob": 50,
-      "total_prediction": "Тотал БОЛЬШЕ 227.5",
+      "total_prediction": "Тотал БОЛЬШЕ 229.5",
       "bookmakers_list": "FanDuel, Betfair, Betfair, William Hill, Paddy Power",
       "bookmakers_odds": [
         {
           "name": "FanDuel",
-          "home": 1.91,
+          "home": 1.93,
           "away": 1.93
         },
         {
@@ -653,23 +653,23 @@
         {
           "name": "Unibet (UK)",
           "home": 1.88,
-          "away": 1.98
+          "away": 1.95
         },
         {
           "name": "Betfred (UK)",
-          "home": 1.83,
-          "away": 1.95
+          "home": 1.85,
+          "away": 1.91
         }
       ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: New Orleans Pelicans (50%)",
+      "ai_reasoning": "Прогноз на основе коэффициентов: Oklahoma City Thunder (50%)",
       "home_form": "?",
       "away_form": "?",
       "home_ppg": "?",
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 1.99,
-      "away_odds": 2.01
+      "home_odds": 2.0,
+      "away_odds": 2.0
     },
     {
       "date": "24.12.2026",
@@ -688,8 +688,8 @@
         },
         {
           "name": "Betfair",
-          "home": 1.78,
-          "away": 2.24
+          "home": 1.77,
+          "away": 2.26
         },
         {
           "name": "Paddy Power",
@@ -698,8 +698,8 @@
         },
         {
           "name": "Betfair",
-          "home": 1.78,
-          "away": 2.24
+          "home": 1.77,
+          "away": 2.26
         },
         {
           "name": "Unibet (FR)",
@@ -769,13 +769,13 @@
         },
         {
           "name": "Betfair",
-          "home": 3.6,
-          "away": 1.38
+          "home": 3.55,
+          "away": 1.37
         },
         {
           "name": "Betfair",
-          "home": 3.6,
-          "away": 1.38
+          "home": 3.55,
+          "away": 1.37
         },
         {
           "name": "William Hill",
@@ -810,18 +810,18 @@
         },
         {
           "name": "Betfair",
-          "home": 1.63,
-          "away": 2.54
+          "home": 1.66,
+          "away": 2.48
         },
         {
           "name": "888sport",
-          "home": 1.5,
-          "away": 2.6
+          "home": 1.53,
+          "away": 2.5
         },
         {
           "name": "Betfair",
-          "home": 1.64,
-          "away": 2.54
+          "home": 1.66,
+          "away": 2.48
         },
         {
           "name": "Betclic (FR)",
@@ -872,12 +872,12 @@
         {
           "name": "Betfair",
           "home": 2.56,
-          "away": 1.63
+          "away": 1.64
         },
         {
           "name": "Betfair",
           "home": 2.56,
-          "away": 1.63
+          "away": 1.64
         },
         {
           "name": "Paddy Power",
@@ -1221,5 +1221,5 @@
       "away_odds": 1.94
     }
   ],
-  "updated_at": "2026-12-23T16:18:01.473017"
+  "updated_at": "2026-12-23T17:03:58.723540"
 }
