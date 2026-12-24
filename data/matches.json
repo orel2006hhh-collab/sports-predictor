@@ -94,7 +94,7 @@
         {
           "name": "Casumo",
           "home": 1.36,
-          "away": 2.62
+          "away": 2.75
         },
         {
           "name": "BetRivers",
@@ -128,19 +128,19 @@
       "home": "Los Angeles Lakers",
       "away": "Philadelphia 76ers",
       "winner": "Los Angeles Lakers",
-      "prob": 60,
-      "total_prediction": "Тотал БОЛЬШЕ 223.5",
+      "prob": 59,
+      "total_prediction": "Тотал БОЛЬШЕ 221.5",
       "bookmakers_list": "FanDuel, Paddy Power, Sky Bet, Betfair Sportsbook, Casumo",
       "bookmakers_odds": [
         {
           "name": "FanDuel",
-          "home": 1.6,
-          "away": 2.42
+          "home": 1.64,
+          "away": 2.32
         },
         {
           "name": "Paddy Power",
-          "home": 1.57,
-          "away": 2.38
+          "home": 1.6,
+          "away": 2.3
         },
         {
           "name": "Sky Bet",
@@ -173,15 +173,15 @@
           "away": 2.4
         }
       ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: Los Angeles Lakers (60%)",
+      "ai_reasoning": "Прогноз на основе коэффициентов: Los Angeles Lakers (59%)",
       "home_form": "?",
       "away_form": "?",
       "home_ppg": "?",
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 1.66,
-      "away_odds": 2.52
+      "home_odds": 1.71,
+      "away_odds": 2.41
     },
     {
       "date": "26.12.2026",
@@ -215,8 +215,8 @@
         },
         {
           "name": "Casumo",
-          "home": 1.44,
-          "away": 2.5
+          "home": 1.4,
+          "away": 2.62
         },
         {
           "name": "BetRivers",
@@ -281,18 +281,18 @@
         },
         {
           "name": "BetRivers",
-          "home": 2.2,
-          "away": 1.68
+          "home": 2.35,
+          "away": 1.61
         },
         {
           "name": "Virgin Bet",
-          "home": 2.17,
-          "away": 1.66
+          "home": 2.3,
+          "away": 1.58
         },
         {
           "name": "LiveScore Bet",
-          "home": 2.2,
-          "away": 1.68
+          "home": 2.33,
+          "away": 1.6
         }
       ],
       "ai_reasoning": "Прогноз на основе коэффициентов: Denver Nuggets (58%)",
@@ -306,5 +306,5 @@
       "away_odds": 1.72
     }
   ],
-  "updated_at": "2026-12-24T16:08:38.164534"
+  "updated_at": "2026-12-24T17:04:23.509833"
 }
