@@ -2,7 +2,7 @@
   "matches": [
     {
       "date": "25.12.2026",
-      "time": "20:00",
+      "time": "20:10",
       "home": "New York Knicks",
       "away": "San Antonio Spurs",
       "winner": "San Antonio Spurs",
@@ -93,23 +93,23 @@
         },
         {
           "name": "Casumo",
-          "home": 1.4,
+          "home": 1.36,
           "away": 2.8
         },
         {
           "name": "BetRivers",
-          "home": 1.43,
-          "away": 2.88
+          "home": 1.38,
+          "away": 3.05
         },
         {
           "name": "Virgin Bet",
-          "home": 1.41,
-          "away": 2.85
+          "home": 1.42,
+          "away": 2.8
         },
         {
           "name": "LiveScore Bet",
-          "home": 1.42,
-          "away": 2.85
+          "home": 1.38,
+          "away": 3.05
         }
       ],
       "ai_reasoning": "Прогноз на основе коэффициентов: Boston Celtics (67%)",
@@ -215,8 +215,8 @@
         },
         {
           "name": "Casumo",
-          "home": 1.48,
-          "away": 2.4
+          "home": 1.5,
+          "away": 2.38
         },
         {
           "name": "BetRivers",
@@ -306,5 +306,5 @@
       "away_odds": 1.57
     }
   ],
-  "updated_at": "2026-12-25T16:14:15.961176"
+  "updated_at": "2026-12-25T17:06:15.223952"
 }
