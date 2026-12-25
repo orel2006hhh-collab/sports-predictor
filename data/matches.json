@@ -6,14 +6,14 @@
       "home": "New York Knicks",
       "away": "San Antonio Spurs",
       "winner": "San Antonio Spurs",
-      "prob": 62,
-      "total_prediction": "Тотал БОЛЬШЕ 214.5",
+      "prob": 63,
+      "total_prediction": "Тотал БОЛЬШЕ 212.5",
       "bookmakers_list": "FanDuel, Paddy Power, Sky Bet, Betfair Sportsbook, Casumo",
       "bookmakers_odds": [
         {
           "name": "FanDuel",
-          "home": 2.52,
-          "away": 1.56
+          "home": 2.58,
+          "away": 1.53
         },
         {
           "name": "Paddy Power",
@@ -27,13 +27,13 @@
         },
         {
           "name": "Betfair Sportsbook",
-          "home": 2.5,
-          "away": 1.53
+          "home": 2.55,
+          "away": 1.5
         },
         {
           "name": "Casumo",
           "home": 2.5,
-          "away": 1.44
+          "away": 1.48
         },
         {
           "name": "BetRivers",
@@ -48,18 +48,18 @@
         {
           "name": "LiveScore Bet",
           "home": 2.6,
-          "away": 1.49
+          "away": 1.5
         }
       ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: San Antonio Spurs (62%)",
+      "ai_reasoning": "Прогноз на основе коэффициентов: San Antonio Spurs (63%)",
       "home_form": "?",
       "away_form": "?",
       "home_ppg": "?",
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 2.62,
-      "away_odds": 1.62
+      "home_odds": 2.68,
+      "away_odds": 1.59
     },
     {
       "date": "25.12.2026",
@@ -67,19 +67,19 @@
       "home": "Boston Celtics",
       "away": "Miami Heat",
       "winner": "Boston Celtics",
-      "prob": 66,
+      "prob": 67,
       "total_prediction": "Тотал БОЛЬШЕ 227.5",
       "bookmakers_list": "FanDuel, Paddy Power, Sky Bet, Betfair Sportsbook, Casumo",
       "bookmakers_odds": [
         {
           "name": "FanDuel",
-          "home": 1.45,
-          "away": 2.84
+          "home": 1.43,
+          "away": 2.9
         },
         {
           "name": "Paddy Power",
-          "home": 1.44,
-          "away": 2.7
+          "home": 1.4,
+          "away": 2.88
         },
         {
           "name": "Sky Bet",
@@ -88,39 +88,39 @@
         },
         {
           "name": "Betfair Sportsbook",
-          "home": 1.44,
-          "away": 2.75
+          "home": 1.4,
+          "away": 2.88
         },
         {
           "name": "Casumo",
-          "home": 1.36,
-          "away": 2.75
+          "home": 1.4,
+          "away": 2.8
         },
         {
           "name": "BetRivers",
-          "home": 1.4,
-          "away": 3.0
+          "home": 1.43,
+          "away": 2.88
         },
         {
           "name": "Virgin Bet",
-          "home": 1.38,
-          "away": 2.95
+          "home": 1.41,
+          "away": 2.85
         },
         {
           "name": "LiveScore Bet",
-          "home": 1.4,
-          "away": 3.0
+          "home": 1.42,
+          "away": 2.85
         }
       ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: Boston Celtics (66%)",
+      "ai_reasoning": "Прогноз на основе коэффициентов: Boston Celtics (67%)",
       "home_form": "?",
       "away_form": "?",
       "home_ppg": "?",
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 1.51,
-      "away_odds": 2.95
+      "home_odds": 1.49,
+      "away_odds": 3.02
     },
     {
       "date": "26.12.2026",
@@ -128,60 +128,60 @@
       "home": "Los Angeles Lakers",
       "away": "Philadelphia 76ers",
       "winner": "Los Angeles Lakers",
-      "prob": 59,
-      "total_prediction": "Тотал БОЛЬШЕ 221.5",
+      "prob": 51,
+      "total_prediction": "Тотал БОЛЬШЕ 219.5",
       "bookmakers_list": "FanDuel, Paddy Power, Sky Bet, Betfair Sportsbook, Casumo",
       "bookmakers_odds": [
         {
           "name": "FanDuel",
-          "home": 1.64,
-          "away": 2.32
+          "home": 1.89,
+          "away": 1.96
         },
         {
           "name": "Paddy Power",
-          "home": 1.6,
-          "away": 2.3
+          "home": 1.9,
+          "away": 1.9
         },
         {
           "name": "Sky Bet",
-          "home": 1.62,
-          "away": 2.25
+          "home": 1.83,
+          "away": 1.91
         },
         {
           "name": "Betfair Sportsbook",
-          "home": 1.62,
-          "away": 2.25
+          "home": 1.9,
+          "away": 1.9
         },
         {
           "name": "Casumo",
-          "home": 1.53,
-          "away": 2.25
+          "home": 1.75,
+          "away": 1.95
         },
         {
           "name": "BetRivers",
-          "home": 1.57,
-          "away": 2.43
+          "home": 1.83,
+          "away": 1.97
         },
         {
           "name": "Virgin Bet",
-          "home": 1.56,
-          "away": 2.38
+          "home": 1.81,
+          "away": 1.96
         },
         {
           "name": "LiveScore Bet",
-          "home": 1.57,
-          "away": 2.4
+          "home": 1.83,
+          "away": 1.98
         }
       ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: Los Angeles Lakers (59%)",
+      "ai_reasoning": "Прогноз на основе коэффициентов: Los Angeles Lakers (51%)",
       "home_form": "?",
       "away_form": "?",
       "home_ppg": "?",
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 1.71,
-      "away_odds": 2.41
+      "home_odds": 1.96,
+      "away_odds": 2.04
     },
     {
       "date": "26.12.2026",
@@ -189,60 +189,60 @@
       "home": "Minnesota Timberwolves",
       "away": "Oklahoma City Thunder",
       "winner": "Minnesota Timberwolves",
-      "prob": 66,
-      "total_prediction": "Тотал БОЛЬШЕ 225.5",
+      "prob": 62,
+      "total_prediction": "Тотал БОЛЬШЕ 223.5",
       "bookmakers_list": "FanDuel, Paddy Power, Sky Bet, Betfair Sportsbook, Casumo",
       "bookmakers_odds": [
         {
           "name": "FanDuel",
-          "home": 1.47,
-          "away": 2.8
+          "home": 1.54,
+          "away": 2.54
         },
         {
           "name": "Paddy Power",
-          "home": 1.44,
-          "away": 2.7
+          "home": 1.5,
+          "away": 2.55
         },
         {
           "name": "Sky Bet",
-          "home": 1.44,
-          "away": 2.75
+          "home": 1.53,
+          "away": 2.5
         },
         {
           "name": "Betfair Sportsbook",
-          "home": 1.44,
-          "away": 2.75
+          "home": 1.5,
+          "away": 2.55
         },
         {
           "name": "Casumo",
-          "home": 1.4,
-          "away": 2.62
+          "home": 1.48,
+          "away": 2.4
         },
         {
           "name": "BetRivers",
-          "home": 1.43,
-          "away": 2.85
+          "home": 1.54,
+          "away": 2.5
         },
         {
           "name": "Virgin Bet",
-          "home": 1.42,
-          "away": 2.8
+          "home": 1.52,
+          "away": 2.48
         },
         {
           "name": "LiveScore Bet",
-          "home": 1.43,
-          "away": 2.8
+          "home": 1.53,
+          "away": 2.5
         }
       ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: Minnesota Timberwolves (66%)",
+      "ai_reasoning": "Прогноз на основе коэффициентов: Minnesota Timberwolves (62%)",
       "home_form": "?",
       "away_form": "?",
       "home_ppg": "?",
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 1.52,
-      "away_odds": 2.91
+      "home_odds": 1.61,
+      "away_odds": 2.65
     },
     {
       "date": "26.12.2026",
@@ -250,61 +250,61 @@
       "home": "Golden State Warriors",
       "away": "Denver Nuggets",
       "winner": "Denver Nuggets",
-      "prob": 58,
+      "prob": 64,
       "total_prediction": "Тотал БОЛЬШЕ 235.5",
       "bookmakers_list": "FanDuel, Paddy Power, Sky Bet, Betfair Sportsbook, Casumo",
       "bookmakers_odds": [
         {
           "name": "FanDuel",
-          "home": 2.3,
-          "away": 1.65
+          "home": 2.66,
+          "away": 1.51
         },
         {
           "name": "Paddy Power",
-          "home": 2.25,
-          "away": 1.61
+          "home": 2.62,
+          "away": 1.47
         },
         {
           "name": "Sky Bet",
-          "home": 2.25,
-          "away": 1.62
+          "home": 2.63,
+          "away": 1.5
         },
         {
           "name": "Betfair Sportsbook",
-          "home": 2.25,
-          "away": 1.62
+          "home": 2.63,
+          "away": 1.47
         },
         {
           "name": "Casumo",
-          "home": 2.15,
-          "away": 1.57
+          "home": 2.5,
+          "away": 1.44
         },
         {
           "name": "BetRivers",
-          "home": 2.35,
-          "away": 1.61
+          "home": 2.7,
+          "away": 1.48
         },
         {
           "name": "Virgin Bet",
-          "home": 2.3,
-          "away": 1.58
+          "home": 2.65,
+          "away": 1.45
         },
         {
           "name": "LiveScore Bet",
-          "home": 2.33,
-          "away": 1.6
+          "home": 2.7,
+          "away": 1.47
         }
       ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: Denver Nuggets (58%)",
+      "ai_reasoning": "Прогноз на основе коэффициентов: Denver Nuggets (64%)",
       "home_form": "?",
       "away_form": "?",
       "home_ppg": "?",
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 2.39,
-      "away_odds": 1.72
+      "home_odds": 2.77,
+      "away_odds": 1.57
     }
   ],
-  "updated_at": "2026-12-24T17:04:23.509833"
+  "updated_at": "2026-12-25T16:14:15.961176"
 }
