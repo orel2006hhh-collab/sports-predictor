@@ -6,19 +6,19 @@
       "home": "Washington Wizards",
       "away": "Portland Trail Blazers",
       "winner": "Portland Trail Blazers",
-      "prob": 68,
+      "prob": 67,
       "total_prediction": "Тотал БОЛЬШЕ 222.5",
       "bookmakers_list": "DraftKings, Matchbook, Tipico, Betfair, Codere (IT)",
       "bookmakers_odds": [
         {
           "name": "DraftKings",
-          "home": 2.96,
-          "away": 1.42
+          "home": 2.9,
+          "away": 1.44
         },
         {
           "name": "Matchbook",
           "home": 3.05,
-          "away": 1.47
+          "away": 1.48
         },
         {
           "name": "Tipico",
@@ -27,39 +27,39 @@
         },
         {
           "name": "Betfair",
-          "home": 3.05,
-          "away": 1.47
+          "home": 3.0,
+          "away": 1.48
         },
         {
           "name": "Codere (IT)",
-          "home": 2.75,
-          "away": 1.45
+          "home": 2.85,
+          "away": 1.43
         },
         {
           "name": "Betfair",
           "home": 3.05,
-          "away": 1.47
+          "away": 1.48
         },
         {
           "name": "GTbets",
-          "home": 2.95,
-          "away": 1.41
+          "home": 2.9,
+          "away": 1.43
         },
         {
           "name": "Smarkets",
-          "home": 2.98,
-          "away": 1.46
+          "home": 2.94,
+          "away": 1.47
         }
       ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: Portland Trail Blazers (68%)",
+      "ai_reasoning": "Прогноз на основе коэффициентов: Portland Trail Blazers (67%)",
       "home_form": "?",
       "away_form": "?",
       "home_ppg": "?",
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 3.08,
-      "away_odds": 1.48
+      "home_odds": 3.02,
+      "away_odds": 1.5
     },
     {
       "date": "26.12.2026",
@@ -68,7 +68,7 @@
       "away": "Charlotte Hornets",
       "winner": "Atlanta Hawks",
       "prob": 66,
-      "total_prediction": "Тотал БОЛЬШЕ 214.5",
+      "total_prediction": "Тотал БОЛЬШЕ 213.5",
       "bookmakers_list": "DraftKings, Smarkets, Codere (IT), Betfair, Tipico",
       "bookmakers_odds": [
         {
@@ -79,17 +79,17 @@
         {
           "name": "Smarkets",
           "home": 1.49,
-          "away": 2.94
+          "away": 2.96
         },
         {
           "name": "Codere (IT)",
           "home": 1.45,
-          "away": 2.75
+          "away": 2.8
         },
         {
           "name": "Betfair",
-          "home": 1.5,
-          "away": 2.96
+          "home": 1.49,
+          "away": 2.98
         },
         {
           "name": "Tipico",
@@ -99,17 +99,17 @@
         {
           "name": "Pinnacle",
           "home": 1.47,
-          "away": 2.87
+          "away": 2.89
         },
         {
           "name": "Matchbook",
-          "home": 1.5,
+          "home": 1.49,
           "away": 2.98
         },
         {
           "name": "Betfair",
           "home": 1.49,
-          "away": 2.96
+          "away": 2.98
         }
       ],
       "ai_reasoning": "Прогноз на основе коэффициентов: Atlanta Hawks (66%)",
@@ -144,7 +144,7 @@
         },
         {
           "name": "Smarkets",
-          "home": 2.3,
+          "home": 2.28,
           "away": 1.72
         },
         {
@@ -159,18 +159,18 @@
         },
         {
           "name": "Betfair",
-          "home": 2.32,
-          "away": 1.73
+          "home": 2.3,
+          "away": 1.74
         },
         {
           "name": "Matchbook",
-          "home": 2.32,
+          "home": 2.3,
           "away": 1.74
         },
         {
           "name": "Betfair",
-          "home": 2.32,
-          "away": 1.73
+          "home": 2.3,
+          "away": 1.74
         }
       ],
       "ai_reasoning": "Прогноз на основе коэффициентов: Indiana Pacers (57%)",
@@ -205,7 +205,7 @@
         },
         {
           "name": "Smarkets",
-          "home": 1.69,
+          "home": 1.76,
           "away": 2.22
         },
         {
@@ -226,12 +226,12 @@
         {
           "name": "Betfair",
           "home": 1.78,
-          "away": 2.26
+          "away": 2.24
         },
         {
           "name": "Betfair",
           "home": 1.78,
-          "away": 2.26
+          "away": 2.24
         }
       ],
       "ai_reasoning": "Прогноз на основе коэффициентов: Brooklyn Nets (55%)",
@@ -267,17 +267,17 @@
         {
           "name": "Betfair",
           "home": 1.65,
-          "away": 2.48
+          "away": 2.5
         },
         {
           "name": "Matchbook",
           "home": 1.65,
-          "away": 2.48
+          "away": 2.5
         },
         {
           "name": "Betfair",
           "home": 1.65,
-          "away": 2.48
+          "away": 2.5
         },
         {
           "name": "Betfred (UK)",
@@ -286,8 +286,8 @@
         },
         {
           "name": "BetOnline.ag",
-          "home": 1.61,
-          "away": 2.45
+          "home": 1.64,
+          "away": 2.37
         },
         {
           "name": "Pinnacle",
@@ -322,13 +322,13 @@
         },
         {
           "name": "Betfair",
-          "home": 2.66,
-          "away": 1.59
+          "home": 2.68,
+          "away": 1.58
         },
         {
           "name": "Betfair",
-          "home": 2.66,
-          "away": 1.59
+          "home": 2.68,
+          "away": 1.58
         },
         {
           "name": "Betfred (UK)",
@@ -372,29 +372,29 @@
       "home": "Dallas Mavericks",
       "away": "Phoenix Suns",
       "winner": "Dallas Mavericks",
-      "prob": 58,
+      "prob": 57,
       "total_prediction": "Тотал БОЛЬШЕ 221.5",
       "bookmakers_list": "DraftKings, Betfair, Pinnacle, Ladbrokes, 888sport",
       "bookmakers_odds": [
         {
           "name": "DraftKings",
-          "home": 1.65,
-          "away": 2.31
+          "home": 1.68,
+          "away": 2.24
         },
         {
           "name": "Betfair",
-          "home": 1.73,
-          "away": 2.34
+          "home": 1.76,
+          "away": 2.28
         },
         {
           "name": "Pinnacle",
-          "home": 1.71,
-          "away": 2.25
+          "home": 1.72,
+          "away": 2.23
         },
         {
           "name": "Ladbrokes",
-          "home": 1.65,
-          "away": 2.25
+          "home": 1.67,
+          "away": 2.2
         },
         {
           "name": "888sport",
@@ -403,29 +403,29 @@
         },
         {
           "name": "BetOnline.ag",
-          "home": 1.67,
-          "away": 2.3
+          "home": 1.69,
+          "away": 2.25
         },
         {
           "name": "Smarkets",
-          "home": 1.71,
-          "away": 2.32
+          "home": 1.72,
+          "away": 2.14
         },
         {
           "name": "Betfair",
-          "home": 1.73,
-          "away": 2.34
+          "home": 1.76,
+          "away": 2.28
         }
       ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: Dallas Mavericks (58%)",
+      "ai_reasoning": "Прогноз на основе коэффициентов: Dallas Mavericks (57%)",
       "home_form": "?",
       "away_form": "?",
       "home_ppg": "?",
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 1.71,
-      "away_odds": 2.4
+      "home_odds": 1.75,
+      "away_odds": 2.33
     },
     {
       "date": "27.12.2026",
@@ -434,7 +434,7 @@
       "away": "Memphis Grizzlies",
       "winner": "Memphis Grizzlies",
       "prob": 75,
-      "total_prediction": "Тотал БОЛЬШЕ 219.5",
+      "total_prediction": "Тотал БОЛЬШЕ 220.5",
       "bookmakers_list": "DraftKings, 888sport, BoyleSports, Unibet (FR), BetOnline.ag",
       "bookmakers_odds": [
         {
@@ -449,18 +449,18 @@
         },
         {
           "name": "BoyleSports",
-          "home": 3.75,
-          "away": 1.25
-        },
-        {
-          "name": "Unibet (FR)",
           "home": 3.6,
           "away": 1.25
         },
         {
+          "name": "Unibet (FR)",
+          "home": 3.55,
+          "away": 1.25
+        },
+        {
           "name": "BetOnline.ag",
-          "home": 3.8,
-          "away": 1.29
+          "home": 3.96,
+          "away": 1.27
         },
         {
           "name": "Ladbrokes",
@@ -489,5 +489,5 @@
       "away_odds": 1.33
     }
   ],
-  "updated_at": "2026-12-26T15:31:11.896842"
+  "updated_at": "2026-12-26T16:03:03.259238"
 }
