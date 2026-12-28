@@ -128,23 +128,23 @@
       "home": "Phoenix Suns",
       "away": "Golden State Warriors",
       "winner": "Phoenix Suns",
-      "prob": 77,
+      "prob": 76,
       "total_prediction": "Тотал БОЛЬШЕ 219.5",
       "bookmakers_list": "FanDuel, Paddy Power, Casumo, Betfred (UK), 888sport",
       "bookmakers_odds": [
         {
           "name": "FanDuel",
-          "home": 1.26,
-          "away": 4.1
+          "home": 1.27,
+          "away": 4.0
         },
         {
           "name": "Paddy Power",
-          "home": 1.22,
-          "away": 4.1
+          "home": 1.25,
+          "away": 3.8
         },
         {
           "name": "Casumo",
-          "home": 1.22,
+          "home": 1.25,
           "away": 3.6
         },
         {
@@ -164,8 +164,8 @@
         },
         {
           "name": "Codere (IT)",
-          "home": 1.26,
-          "away": 3.75
+          "home": 1.27,
+          "away": 3.85
         },
         {
           "name": "Unibet (FR)",
@@ -173,15 +173,15 @@
           "away": 3.6
         }
       ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: Phoenix Suns (77%)",
+      "ai_reasoning": "Прогноз на основе коэффициентов: Phoenix Suns (76%)",
       "home_form": "?",
       "away_form": "?",
       "home_ppg": "?",
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 1.31,
-      "away_odds": 4.26
+      "home_odds": 1.32,
+      "away_odds": 4.16
     },
     {
       "date": "29.12.2026",
@@ -189,24 +189,24 @@
       "home": "Denver Nuggets",
       "away": "Minnesota Timberwolves",
       "winner": "Denver Nuggets",
-      "prob": 66,
-      "total_prediction": "Тотал БОЛЬШЕ 230.5",
+      "prob": 67,
+      "total_prediction": "Тотал БОЛЬШЕ 229.5",
       "bookmakers_list": "FanDuel, Paddy Power, Unibet (FR), 888sport, Unibet (UK)",
       "bookmakers_odds": [
         {
           "name": "FanDuel",
-          "home": 1.45,
-          "away": 2.84
+          "home": 1.44,
+          "away": 2.88
         },
         {
           "name": "Paddy Power",
-          "home": 1.44,
-          "away": 2.7
+          "home": 1.4,
+          "away": 2.88
         },
         {
           "name": "Unibet (FR)",
-          "home": 1.46,
-          "away": 2.7
+          "home": 1.44,
+          "away": 2.75
         },
         {
           "name": "888sport",
@@ -215,18 +215,18 @@
         },
         {
           "name": "Unibet (UK)",
-          "home": 1.48,
-          "away": 2.75
+          "home": 1.45,
+          "away": 2.85
         },
         {
           "name": "Codere (IT)",
-          "home": 1.46,
-          "away": 2.7
+          "home": 1.44,
+          "away": 2.75
         },
         {
           "name": "Betfred (UK)",
-          "home": 1.45,
-          "away": 2.7
+          "home": 1.44,
+          "away": 2.75
         },
         {
           "name": "William Hill",
@@ -234,16 +234,16 @@
           "away": 2.75
         }
       ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: Denver Nuggets (66%)",
+      "ai_reasoning": "Прогноз на основе коэффициентов: Denver Nuggets (67%)",
       "home_form": "?",
       "away_form": "?",
       "home_ppg": "?",
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 1.51,
-      "away_odds": 2.95
+      "home_odds": 1.5,
+      "away_odds": 2.99
     }
   ],
-  "updated_at": "2026-12-28T19:45:51.774925"
+  "updated_at": "2026-12-28T20:38:59.882348"
 }
