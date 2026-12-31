@@ -7,7 +7,7 @@
       "away": "San Antonio Spurs",
       "winner": "San Antonio Spurs",
       "prob": 77,
-      "total_prediction": "Тотал БОЛЬШЕ 206.5",
+      "total_prediction": "Тотал БОЛЬШЕ 205.5",
       "bookmakers_list": "FanDuel, Paddy Power, 1xBet, Betway, Casumo",
       "bookmakers_odds": [
         {
@@ -32,8 +32,8 @@
         },
         {
           "name": "Casumo",
-          "home": 3.5,
-          "away": 1.25
+          "home": 3.6,
+          "away": 1.29
         },
         {
           "name": "888sport",
@@ -42,13 +42,13 @@
         },
         {
           "name": "Unibet (FR)",
-          "home": 3.7,
+          "home": 3.65,
           "away": 1.27
         },
         {
           "name": "Unibet (UK)",
           "home": 3.8,
-          "away": 1.28
+          "away": 1.29
         }
       ],
       "ai_reasoning": "Прогноз на основе коэффициентов: San Antonio Spurs (77%)",
@@ -195,13 +195,13 @@
       "bookmakers_odds": [
         {
           "name": "FanDuel",
-          "home": 1.77,
-          "away": 2.1
+          "home": 1.79,
+          "away": 2.08
         },
         {
           "name": "Paddy Power",
-          "home": 1.72,
-          "away": 2.1
+          "home": 1.75,
+          "away": 2.05
         },
         {
           "name": "Betfred (UK)",
@@ -230,8 +230,8 @@
         },
         {
           "name": "Casumo",
-          "home": 1.7,
-          "away": 2.1
+          "home": 1.73,
+          "away": 2.0
         }
       ],
       "ai_reasoning": "Прогноз на основе коэффициентов: Indiana Pacers (54%)",
@@ -241,8 +241,8 @@
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 1.84,
-      "away_odds": 2.19
+      "home_odds": 1.86,
+      "away_odds": 2.16
     },
     {
       "date": "01.01.2027",
@@ -332,8 +332,8 @@
         },
         {
           "name": "Codere (IT)",
-          "home": 2.55,
-          "away": 1.49
+          "home": 2.6,
+          "away": 1.5
         },
         {
           "name": "Betclic (FR)",
@@ -413,8 +413,8 @@
         },
         {
           "name": "Smarkets",
-          "home": 5.7,
-          "away": 1.2
+          "home": 5.5,
+          "away": 1.19
         }
       ],
       "ai_reasoning": "Прогноз на основе коэффициентов: Los Angeles Lakers (81%)",
@@ -444,8 +444,8 @@
         },
         {
           "name": "1xBet",
-          "home": 1.75,
-          "away": 2.15
+          "home": 1.78,
+          "away": 2.12
         },
         {
           "name": "Paddy Power",
@@ -455,7 +455,7 @@
         {
           "name": "Unibet (FR)",
           "home": 1.71,
-          "away": 2.05
+          "away": 2.0
         },
         {
           "name": "888sport",
@@ -500,8 +500,8 @@
       "bookmakers_odds": [
         {
           "name": "FanDuel",
-          "home": 2.14,
-          "away": 1.75
+          "home": 2.16,
+          "away": 1.74
         },
         {
           "name": "Betfair",
@@ -510,8 +510,8 @@
         },
         {
           "name": "Paddy Power",
-          "home": 2.1,
-          "away": 1.72
+          "home": 2.15,
+          "away": 1.67
         },
         {
           "name": "Betfair",
@@ -546,9 +546,9 @@
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 2.23,
-      "away_odds": 1.82
+      "home_odds": 2.24,
+      "away_odds": 1.8
     }
   ],
-  "updated_at": "2026-12-31T16:58:29.413171"
+  "updated_at": "2026-12-31T17:43:52.145282"
 }
