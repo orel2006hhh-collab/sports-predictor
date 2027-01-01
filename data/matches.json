@@ -1,39 +1,329 @@
 {
   "matches": [
     {
-      "date": "31.12.2026",
-      "time": "21:10",
-      "home": "Charlotte Hornets",
+      "date": "02.01.2027",
+      "time": "01:10",
+      "home": "Washington Wizards",
       "away": "San Antonio Spurs",
       "winner": "San Antonio Spurs",
-      "prob": 77,
-      "total_prediction": "Тотал БОЛЬШЕ 205.5",
-      "bookmakers_list": "FanDuel, Paddy Power, 1xBet, Betway, Casumo",
+      "prob": 84,
+      "total_prediction": "Тотал БОЛЬШЕ 217.5",
+      "bookmakers_list": "FanDuel, Betfair, Betfair, Paddy Power, Betfred (UK)",
       "bookmakers_odds": [
         {
           "name": "FanDuel",
-          "home": 4.1,
-          "away": 1.26
+          "home": 6.0,
+          "away": 1.14
+        },
+        {
+          "name": "Betfair",
+          "home": 6.4,
+          "away": 1.18
+        },
+        {
+          "name": "Betfair",
+          "home": 6.4,
+          "away": 1.18
         },
         {
           "name": "Paddy Power",
-          "home": 4.1,
-          "away": 1.22
+          "home": 6.0,
+          "away": 1.12
+        },
+        {
+          "name": "Betfred (UK)",
+          "home": 5.25,
+          "away": 1.15
+        },
+        {
+          "name": "Unibet (UK)",
+          "home": 5.6,
+          "away": 1.16
+        },
+        {
+          "name": "Unibet (FR)",
+          "home": 4.95,
+          "away": 1.14
+        },
+        {
+          "name": "888sport",
+          "home": 5.2,
+          "away": 1.15
+        }
+      ],
+      "ai_reasoning": "Прогноз на основе коэффициентов: San Antonio Spurs (84%)",
+      "home_form": "?",
+      "away_form": "?",
+      "home_ppg": "?",
+      "away_ppg": "?",
+      "home_win_pct": "?",
+      "away_win_pct": "?",
+      "home_odds": 6.25,
+      "away_odds": 1.19
+    },
+    {
+      "date": "02.01.2027",
+      "time": "03:40",
+      "home": "Detroit Pistons",
+      "away": "Orlando Magic",
+      "winner": "Detroit Pistons",
+      "prob": 69,
+      "total_prediction": "Тотал БОЛЬШЕ 210.5",
+      "bookmakers_list": "FanDuel, Betfair, Betfair, 1xBet, Paddy Power",
+      "bookmakers_odds": [
+        {
+          "name": "FanDuel",
+          "home": 1.39,
+          "away": 3.1
+        },
+        {
+          "name": "Betfair",
+          "home": 1.42,
+          "away": 3.3
+        },
+        {
+          "name": "Betfair",
+          "home": 1.42,
+          "away": 3.3
         },
         {
           "name": "1xBet",
-          "home": 3.99,
-          "away": 1.27
+          "home": 1.39,
+          "away": 3.14
         },
         {
-          "name": "Betway",
-          "home": 3.75,
-          "away": 1.25
+          "name": "Paddy Power",
+          "home": 1.4,
+          "away": 2.88
+        },
+        {
+          "name": "888sport",
+          "home": 1.36,
+          "away": 3.1
+        },
+        {
+          "name": "Unibet (UK)",
+          "home": 1.42,
+          "away": 3.0
+        },
+        {
+          "name": "William Hill",
+          "home": 1.36,
+          "away": 3.1
+        }
+      ],
+      "ai_reasoning": "Прогноз на основе коэффициентов: Detroit Pistons (69%)",
+      "home_form": "?",
+      "away_form": "?",
+      "home_ppg": "?",
+      "away_ppg": "?",
+      "home_win_pct": "?",
+      "away_win_pct": "?",
+      "home_odds": 1.45,
+      "away_odds": 3.23
+    },
+    {
+      "date": "02.01.2027",
+      "time": "03:40",
+      "home": "Toronto Raptors",
+      "away": "Los Angeles Clippers",
+      "winner": "Toronto Raptors",
+      "prob": 77,
+      "total_prediction": "Тотал БОЛЬШЕ 219.5",
+      "bookmakers_list": "FanDuel, Betfair, Betfair, Paddy Power, Betfred (UK)",
+      "bookmakers_odds": [
+        {
+          "name": "FanDuel",
+          "home": 1.26,
+          "away": 4.1
+        },
+        {
+          "name": "Betfair",
+          "home": 1.27,
+          "away": 4.5
+        },
+        {
+          "name": "Betfair",
+          "home": 1.27,
+          "away": 4.5
+        },
+        {
+          "name": "Paddy Power",
+          "home": 1.22,
+          "away": 4.1
+        },
+        {
+          "name": "Betfred (UK)",
+          "home": 1.25,
+          "away": 3.8
+        },
+        {
+          "name": "Unibet (FR)",
+          "home": 1.23,
+          "away": 3.7
+        },
+        {
+          "name": "888sport",
+          "home": 1.25,
+          "away": 4.0
         },
         {
           "name": "Casumo",
-          "home": 3.6,
-          "away": 1.29
+          "home": 1.22,
+          "away": 3.6
+        }
+      ],
+      "ai_reasoning": "Прогноз на основе коэффициентов: Toronto Raptors (77%)",
+      "home_form": "?",
+      "away_form": "?",
+      "home_ppg": "?",
+      "away_ppg": "?",
+      "home_win_pct": "?",
+      "away_win_pct": "?",
+      "home_odds": 1.31,
+      "away_odds": 4.26
+    },
+    {
+      "date": "02.01.2027",
+      "time": "04:10",
+      "home": "Milwaukee Bucks",
+      "away": "Philadelphia 76ers",
+      "winner": "Philadelphia 76ers",
+      "prob": 85,
+      "total_prediction": "Тотал БОЛЬШЕ 229.5",
+      "bookmakers_list": "FanDuel, 1xBet, Paddy Power, Casumo, Betfred (UK)",
+      "bookmakers_odds": [
+        {
+          "name": "FanDuel",
+          "home": 6.4,
+          "away": 1.13
+        },
+        {
+          "name": "1xBet",
+          "home": 6.06,
+          "away": 1.15
+        },
+        {
+          "name": "Paddy Power",
+          "home": 6.0,
+          "away": 1.12
+        },
+        {
+          "name": "Casumo",
+          "home": 5.5,
+          "away": 1.11
+        },
+        {
+          "name": "Betfred (UK)",
+          "home": 5.5,
+          "away": 1.13
+        },
+        {
+          "name": "Unibet (UK)",
+          "home": 6.0,
+          "away": 1.15
+        },
+        {
+          "name": "Codere (IT)",
+          "home": 5.6,
+          "away": 1.13
+        },
+        {
+          "name": "888sport",
+          "home": 6.0,
+          "away": 1.12
+        }
+      ],
+      "ai_reasoning": "Прогноз на основе коэффициентов: Philadelphia 76ers (85%)",
+      "home_form": "?",
+      "away_form": "?",
+      "home_ppg": "?",
+      "away_ppg": "?",
+      "home_win_pct": "?",
+      "away_win_pct": "?",
+      "home_odds": 6.66,
+      "away_odds": 1.18
+    },
+    {
+      "date": "02.01.2027",
+      "time": "04:40",
+      "home": "Houston Rockets",
+      "away": "Dallas Mavericks",
+      "winner": "Houston Rockets",
+      "prob": 85,
+      "total_prediction": "Тотал БОЛЬШЕ 219.5",
+      "bookmakers_list": "FanDuel, Unibet (UK), Betfred (UK), Unibet (FR), Paddy Power",
+      "bookmakers_odds": [
+        {
+          "name": "FanDuel",
+          "home": 1.13,
+          "away": 6.3
+        },
+        {
+          "name": "Unibet (UK)",
+          "home": 1.14,
+          "away": 6.25
+        },
+        {
+          "name": "Betfred (UK)",
+          "home": 1.12,
+          "away": 5.75
+        },
+        {
+          "name": "Unibet (FR)",
+          "home": 1.12,
+          "away": 5.4
+        },
+        {
+          "name": "Paddy Power",
+          "home": 1.12,
+          "away": 6.0
+        },
+        {
+          "name": "888sport",
+          "home": 1.11,
+          "away": 6.5
+        },
+        {
+          "name": "Codere (IT)",
+          "home": 1.13,
+          "away": 5.8
+        },
+        {
+          "name": "Betclic (FR)",
+          "home": 1.12,
+          "away": 6.0
+        }
+      ],
+      "ai_reasoning": "Прогноз на основе коэффициентов: Houston Rockets (85%)",
+      "home_form": "?",
+      "away_form": "?",
+      "home_ppg": "?",
+      "away_ppg": "?",
+      "home_win_pct": "?",
+      "away_win_pct": "?",
+      "home_odds": 1.18,
+      "away_odds": 6.56
+    },
+    {
+      "date": "02.01.2027",
+      "time": "05:40",
+      "home": "Utah Jazz",
+      "away": "Boston Celtics",
+      "winner": "Boston Celtics",
+      "prob": 76,
+      "total_prediction": "Тотал БОЛЬШЕ 225.5",
+      "bookmakers_list": "FanDuel, Paddy Power, 888sport, Betfred (UK), Unibet (UK)",
+      "bookmakers_odds": [
+        {
+          "name": "FanDuel",
+          "home": 4.0,
+          "away": 1.27
+        },
+        {
+          "name": "Paddy Power",
+          "home": 3.8,
+          "away": 1.25
         },
         {
           "name": "888sport",
@@ -41,514 +331,41 @@
           "away": 1.25
         },
         {
-          "name": "Unibet (FR)",
-          "home": 3.65,
+          "name": "Betfred (UK)",
+          "home": 3.8,
+          "away": 1.25
+        },
+        {
+          "name": "Unibet (UK)",
+          "home": 4.0,
           "away": 1.27
         },
         {
-          "name": "Unibet (UK)",
-          "home": 3.8,
-          "away": 1.29
-        }
-      ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: San Antonio Spurs (77%)",
-      "home_form": "?",
-      "away_form": "?",
-      "home_ppg": "?",
-      "away_ppg": "?",
-      "home_win_pct": "?",
-      "away_win_pct": "?",
-      "home_odds": 4.26,
-      "away_odds": 1.31
-    },
-    {
-      "date": "31.12.2026",
-      "time": "23:10",
-      "home": "Atlanta Hawks",
-      "away": "Milwaukee Bucks",
-      "winner": "Atlanta Hawks",
-      "prob": 80,
-      "total_prediction": "Тотал БОЛЬШЕ 228.5",
-      "bookmakers_list": "FanDuel, Paddy Power, Betfred (UK), Unibet (UK), 888sport",
-      "bookmakers_odds": [
-        {
-          "name": "FanDuel",
-          "home": 1.21,
-          "away": 4.7
-        },
-        {
-          "name": "Paddy Power",
-          "home": 1.2,
-          "away": 4.33
-        },
-        {
-          "name": "Betfred (UK)",
-          "home": 1.2,
-          "away": 4.4
-        },
-        {
-          "name": "Unibet (UK)",
-          "home": 1.22,
-          "away": 4.6
-        },
-        {
-          "name": "888sport",
-          "home": 1.2,
-          "away": 4.5
-        },
-        {
-          "name": "Unibet (FR)",
-          "home": 1.19,
-          "away": 4.15
-        },
-        {
-          "name": "Codere (IT)",
-          "home": 1.21,
-          "away": 4.5
-        },
-        {
           "name": "William Hill",
-          "home": 1.2,
-          "away": 4.5
-        }
-      ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: Atlanta Hawks (80%)",
-      "home_form": "?",
-      "away_form": "?",
-      "home_ppg": "?",
-      "away_ppg": "?",
-      "home_win_pct": "?",
-      "away_win_pct": "?",
-      "home_odds": 1.26,
-      "away_odds": 4.89
-    },
-    {
-      "date": "31.12.2026",
-      "time": "23:10",
-      "home": "Cleveland Cavaliers",
-      "away": "Los Angeles Clippers",
-      "winner": "Cleveland Cavaliers",
-      "prob": 81,
-      "total_prediction": "Тотал БОЛЬШЕ 229.5",
-      "bookmakers_list": "FanDuel, Paddy Power, Unibet (FR), Unibet (UK), Betfred (UK)",
-      "bookmakers_odds": [
-        {
-          "name": "FanDuel",
-          "home": 1.18,
-          "away": 5.1
-        },
-        {
-          "name": "Paddy Power",
-          "home": 1.17,
-          "away": 5.0
+          "home": 4.0,
+          "away": 1.25
         },
         {
           "name": "Unibet (FR)",
-          "home": 1.16,
-          "away": 4.95
-        },
-        {
-          "name": "Unibet (UK)",
-          "home": 1.19,
-          "away": 5.0
-        },
-        {
-          "name": "Betfred (UK)",
-          "home": 1.17,
-          "away": 4.8
-        },
-        {
-          "name": "888sport",
-          "home": 1.18,
-          "away": 4.8
+          "home": 3.7,
+          "away": 1.24
         },
         {
           "name": "Codere (IT)",
-          "home": 1.18,
-          "away": 4.9
-        },
-        {
-          "name": "Casumo",
-          "home": 1.18,
-          "away": 4.33
+          "home": 3.85,
+          "away": 1.25
         }
       ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: Cleveland Cavaliers (81%)",
+      "ai_reasoning": "Прогноз на основе коэффициентов: Boston Celtics (76%)",
       "home_form": "?",
       "away_form": "?",
       "home_ppg": "?",
       "away_ppg": "?",
       "home_win_pct": "?",
       "away_win_pct": "?",
-      "home_odds": 1.23,
-      "away_odds": 5.32
-    },
-    {
-      "date": "31.12.2026",
-      "time": "23:10",
-      "home": "Indiana Pacers",
-      "away": "Orlando Magic",
-      "winner": "Indiana Pacers",
-      "prob": 54,
-      "total_prediction": "Тотал БОЛЬШЕ 217.5",
-      "bookmakers_list": "FanDuel, Paddy Power, Betfred (UK), 888sport, Codere (IT)",
-      "bookmakers_odds": [
-        {
-          "name": "FanDuel",
-          "home": 1.79,
-          "away": 2.08
-        },
-        {
-          "name": "Paddy Power",
-          "home": 1.75,
-          "away": 2.05
-        },
-        {
-          "name": "Betfred (UK)",
-          "home": 1.75,
-          "away": 2.05
-        },
-        {
-          "name": "888sport",
-          "home": 1.72,
-          "away": 2.1
-        },
-        {
-          "name": "Codere (IT)",
-          "home": 1.76,
-          "away": 2.08
-        },
-        {
-          "name": "Unibet (UK)",
-          "home": 1.78,
-          "away": 2.1
-        },
-        {
-          "name": "Unibet (FR)",
-          "home": 1.71,
-          "away": 2.0
-        },
-        {
-          "name": "Casumo",
-          "home": 1.73,
-          "away": 2.0
-        }
-      ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: Indiana Pacers (54%)",
-      "home_form": "?",
-      "away_form": "?",
-      "home_ppg": "?",
-      "away_ppg": "?",
-      "home_win_pct": "?",
-      "away_win_pct": "?",
-      "home_odds": 1.86,
-      "away_odds": 2.16
-    },
-    {
-      "date": "01.01.2027",
-      "time": "00:10",
-      "home": "Minnesota Timberwolves",
-      "away": "Denver Nuggets",
-      "winner": "Denver Nuggets",
-      "prob": 54,
-      "total_prediction": "Тотал БОЛЬШЕ 231.5",
-      "bookmakers_list": "FanDuel, Paddy Power, 888sport, Unibet (FR), Unibet (UK)",
-      "bookmakers_odds": [
-        {
-          "name": "FanDuel",
-          "home": 2.08,
-          "away": 1.79
-        },
-        {
-          "name": "Paddy Power",
-          "home": 2.05,
-          "away": 1.75
-        },
-        {
-          "name": "888sport",
-          "home": 2.0,
-          "away": 1.8
-        },
-        {
-          "name": "Unibet (FR)",
-          "home": 2.0,
-          "away": 1.72
-        },
-        {
-          "name": "Unibet (UK)",
-          "home": 2.08,
-          "away": 1.78
-        },
-        {
-          "name": "Betfred (UK)",
-          "home": 2.05,
-          "away": 1.75
-        },
-        {
-          "name": "BoyleSports",
-          "home": 2.0,
-          "away": 1.72
-        },
-        {
-          "name": "Codere (IT)",
-          "home": 2.07,
-          "away": 1.77
-        }
-      ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: Denver Nuggets (54%)",
-      "home_form": "?",
-      "away_form": "?",
-      "home_ppg": "?",
-      "away_ppg": "?",
-      "home_win_pct": "?",
-      "away_win_pct": "?",
-      "home_odds": 2.16,
-      "away_odds": 1.86
-    },
-    {
-      "date": "01.01.2027",
-      "time": "02:10",
-      "home": "Sacramento Kings",
-      "away": "Brooklyn Nets",
-      "winner": "Brooklyn Nets",
-      "prob": 64,
-      "total_prediction": "Тотал БОЛЬШЕ 224.5",
-      "bookmakers_list": "FanDuel, 1xBet, Paddy Power, Codere (IT), Betclic (FR)",
-      "bookmakers_odds": [
-        {
-          "name": "FanDuel",
-          "home": 2.68,
-          "away": 1.5
-        },
-        {
-          "name": "1xBet",
-          "home": 2.66,
-          "away": 1.51
-        },
-        {
-          "name": "Paddy Power",
-          "home": 2.62,
-          "away": 1.47
-        },
-        {
-          "name": "Codere (IT)",
-          "home": 2.6,
-          "away": 1.5
-        },
-        {
-          "name": "Betclic (FR)",
-          "home": 2.6,
-          "away": 1.48
-        },
-        {
-          "name": "888sport",
-          "home": 2.75,
-          "away": 1.44
-        },
-        {
-          "name": "Betfred (UK)",
-          "home": 2.55,
-          "away": 1.5
-        },
-        {
-          "name": "Unibet (UK)",
-          "home": 2.75,
-          "away": 1.48
-        }
-      ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: Brooklyn Nets (64%)",
-      "home_form": "?",
-      "away_form": "?",
-      "home_ppg": "?",
-      "away_ppg": "?",
-      "home_win_pct": "?",
-      "away_win_pct": "?",
-      "home_odds": 2.79,
-      "away_odds": 1.56
-    },
-    {
-      "date": "01.01.2027",
-      "time": "04:10",
-      "home": "New Orleans Pelicans",
-      "away": "Los Angeles Lakers",
-      "winner": "Los Angeles Lakers",
-      "prob": 81,
-      "total_prediction": "Тотал БОЛЬШЕ 226.5",
-      "bookmakers_list": "FanDuel, Paddy Power, Unibet (UK), 888sport, Betfred (UK)",
-      "bookmakers_odds": [
-        {
-          "name": "FanDuel",
-          "home": 5.1,
-          "away": 1.18
-        },
-        {
-          "name": "Paddy Power",
-          "home": 5.0,
-          "away": 1.17
-        },
-        {
-          "name": "Unibet (UK)",
-          "home": 5.0,
-          "away": 1.19
-        },
-        {
-          "name": "888sport",
-          "home": 4.8,
-          "away": 1.18
-        },
-        {
-          "name": "Betfred (UK)",
-          "home": 4.75,
-          "away": 1.18
-        },
-        {
-          "name": "Codere (IT)",
-          "home": 4.8,
-          "away": 1.18
-        },
-        {
-          "name": "Unibet (FR)",
-          "home": 4.5,
-          "away": 1.16
-        },
-        {
-          "name": "Smarkets",
-          "home": 5.5,
-          "away": 1.19
-        }
-      ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: Los Angeles Lakers (81%)",
-      "home_form": "?",
-      "away_form": "?",
-      "home_ppg": "?",
-      "away_ppg": "?",
-      "home_win_pct": "?",
-      "away_win_pct": "?",
-      "home_odds": 5.32,
-      "away_odds": 1.23
-    },
-    {
-      "date": "01.01.2027",
-      "time": "04:10",
-      "home": "Oklahoma City Thunder",
-      "away": "Miami Heat",
-      "winner": "Oklahoma City Thunder",
-      "prob": 55,
-      "total_prediction": "Тотал БОЛЬШЕ 227.5",
-      "bookmakers_list": "FanDuel, 1xBet, Paddy Power, Unibet (FR), 888sport",
-      "bookmakers_odds": [
-        {
-          "name": "FanDuel",
-          "home": 1.76,
-          "away": 2.12
-        },
-        {
-          "name": "1xBet",
-          "home": 1.78,
-          "away": 2.12
-        },
-        {
-          "name": "Paddy Power",
-          "home": 1.72,
-          "away": 2.1
-        },
-        {
-          "name": "Unibet (FR)",
-          "home": 1.71,
-          "away": 2.0
-        },
-        {
-          "name": "888sport",
-          "home": 1.7,
-          "away": 2.15
-        },
-        {
-          "name": "Codere (IT)",
-          "home": 1.74,
-          "away": 2.07
-        },
-        {
-          "name": "Betfred (UK)",
-          "home": 1.73,
-          "away": 2.05
-        },
-        {
-          "name": "Casumo",
-          "home": 1.67,
-          "away": 2.05
-        }
-      ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: Oklahoma City Thunder (55%)",
-      "home_form": "?",
-      "away_form": "?",
-      "home_ppg": "?",
-      "away_ppg": "?",
-      "home_win_pct": "?",
-      "away_win_pct": "?",
-      "home_odds": 1.83,
-      "away_odds": 2.21
-    },
-    {
-      "date": "01.01.2027",
-      "time": "05:10",
-      "home": "Phoenix Suns",
-      "away": "New York Knicks",
-      "winner": "New York Knicks",
-      "prob": 55,
-      "total_prediction": "Тотал БОЛЬШЕ 214.5",
-      "bookmakers_list": "FanDuel, Betfair, Paddy Power, Betfair, 888sport",
-      "bookmakers_odds": [
-        {
-          "name": "FanDuel",
-          "home": 2.16,
-          "away": 1.74
-        },
-        {
-          "name": "Betfair",
-          "home": 2.26,
-          "away": 1.78
-        },
-        {
-          "name": "Paddy Power",
-          "home": 2.15,
-          "away": 1.67
-        },
-        {
-          "name": "Betfair",
-          "home": 2.26,
-          "away": 1.78
-        },
-        {
-          "name": "888sport",
-          "home": 2.15,
-          "away": 1.7
-        },
-        {
-          "name": "William Hill",
-          "home": 2.15,
-          "away": 1.7
-        },
-        {
-          "name": "Casumo",
-          "home": 2.05,
-          "away": 1.67
-        },
-        {
-          "name": "Betfred (UK)",
-          "home": 2.1,
-          "away": 1.73
-        }
-      ],
-      "ai_reasoning": "Прогноз на основе коэффициентов: New York Knicks (55%)",
-      "home_form": "?",
-      "away_form": "?",
-      "home_ppg": "?",
-      "away_ppg": "?",
-      "home_win_pct": "?",
-      "away_win_pct": "?",
-      "home_odds": 2.24,
-      "away_odds": 1.8
+      "home_odds": 4.16,
+      "away_odds": 1.32
     }
   ],
-  "updated_at": "2026-12-31T17:43:52.145282"
+  "updated_at": "2027-01-01T17:06:18.741044"
 }
